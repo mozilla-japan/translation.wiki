@@ -2,7 +2,7 @@
 Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメントでの用語の統一性を保つため、訳語として何を選んでいるか代表的な用語について簡単な一覧を作成しています。専門用語以外にもドキュメント作成者や訳者の参考になるものを併せて収録しておりますので、Mozilla 関連訳語集としてもご利用頂けます。
 
 ### 凡例
-* Original English Word
+* Original English Word (特定製品限定場合はそれを明示)
   * OK: 日本語訳
   * NG: 不採用訳語
   * Win/Linux: Windows / Linux での日本語訳
