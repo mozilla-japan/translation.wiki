@@ -35,7 +35,7 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
 * binary
   * OK: バイナリ
 * bonsai
-  * OK: Boisai
+  * OK: Bonsai
 * bookmark (Firefox)
   * OK: ブックマーク
   * cf.: live bookmark
@@ -67,8 +67,6 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
   * cf.: PCDATA
 * certificate
   * OK: 証明書
-* certificate
-  * OK: 証明書
   * cf.: encryption certificate, signing certificate
 * certificate autority
   * OK: 認証局
@@ -85,8 +83,8 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
 * check
   * OK: 確認
   * OK: 調べる
-  * OK: チェック (チェックボックスなど)
-  * NG: チェック (確認する意味で)
+  * OK: チェックを入れる (チェックボックスなど)
+  * NG: チェックする (確認する意味で)
   * cf.: check spelling
 * checkbox
   * OK: チェックボックス
@@ -143,11 +141,14 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
   * OK: データソース
 * deck
   * OK: デック
+  * OK: デッキ
 * default
   * Win/Linux: 既定(の)
   * Mac: デフォルト
 * device
   * OK: デバイス
+  * OK: 端末
+  * note: 「端末」は、Firefox OS や Sync で操作主体となるコンピュータや携帯端末を指す場合に使う。
 * digital signature
   * OK: 電子署名
 * display name
@@ -167,8 +168,8 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
   * OK: メール
   * NG: 電子メール
 * encoging
-  * OK: 文字エンコーディング
-  * NG: 文字エンコード
+  * OK: エンコーディング
+  * NG: エンコード
   * cf.: charcter encoding
 * encryption certificate
   * OK: 暗号化証明書
@@ -307,6 +308,7 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
 * location
   * OK: URL
   * NG: 場所
+  * note: URL を指さない場合は文脈に応じて他の訳語も使用可能。
 * LP
   * OK: LP
   * NG: 言語パック
@@ -445,14 +447,15 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
 * receipt
   * OK: 受信確認
   * cf.: recipient, return receipt
-* recipient
+* recipient (Thunderbird)
   * OK: 受信者
   * cf.: to, sender
 * regression test
   * OK: 退行テスト
   * NG: 回帰テスト
   * NG: リグレッションテスト
-* return receipt
+* return receipt (Thunderbird)
+  * OK: 開封確認
   * OK: 受信確認
   * cf.: receipt
 * revoked (Certification)
@@ -506,7 +509,7 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
   * OK: 解決策
   * OK: 解
 * spacer
-  * OK: スペーサー
+  * OK: スペーサ
 * spam
   * OK: 迷惑メール
   * cf.: junk
@@ -601,7 +604,7 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
 * view
   * OK: ビュー
   * note: ビューはビュー。(^^; ウィンドウと区別して用いられていることに注意。
-* walpaper
+* wallpaper
   * OK: 壁紙
   * OK: 背景
 * watch (Debugger)
