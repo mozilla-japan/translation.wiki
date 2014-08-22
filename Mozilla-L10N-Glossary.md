@@ -167,6 +167,8 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
 * email
   * OK: メール
   * NG: 電子メール
+* encode
+  * OK: エンコード (動画など)
 * encoging
   * OK: エンコーディング
   * OK: 文字エンコーディング
