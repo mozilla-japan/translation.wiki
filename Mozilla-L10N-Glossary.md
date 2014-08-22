@@ -1,7 +1,16 @@
 ## Mozilla 用語集
 Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメントでの用語の統一性を保つため、訳語として何を選んでいるか代表的な用語について簡単な一覧を作成しています。専門用語以外にもドキュメント作成者や訳者の参考になるものを併せて収録しておりますので、Mozilla 関連訳語集としてもご利用頂けます。
 
-### 用語集:
+### 凡例
+* Original English Word
+  * OK: 日本語訳
+  * NG: 不採用訳語
+  * Win/Linux: Windows / Linux での日本語訳
+  * Mac: Mac OS X での日本語訳
+  * cf.: 関連用語
+  * note: コメント
+
+### 用語集
 
 * ～manager
   * OK: ～マネージャ
