@@ -169,7 +169,9 @@ Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメ�
   * NG: 電子メール
 * encoging
   * OK: エンコーディング
+  * OK: 文字エンコーディング
   * NG: エンコード
+  * note: character encoding のことを指している場合、日本語では補完的に「文字エンコーディング」と訳出することもある
   * cf.: charcter encoding
 * encryption certificate
   * OK: 暗号化証明書
