@@ -2,3 +2,5 @@
 [翻訳フォーラム](http://forums.firehacks.org/trans/)  
 [翻訳 Google Groups](http://groups.google.com/group/mozilla-translations-ja)  
 [L10N フォーラム](http://forums.firehacks.org/l10n/)  
+[Mozilla 用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)  
+[Firefox OS 用語集](https://github.com/mozilla-japan/translation/wiki/Firefox-OS-Glossary)  
