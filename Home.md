@@ -1,8 +1,8 @@
-Mozilla 関連の翻訳コミュニティで使用する Wiki です。
+Mozilla 関連の翻訳＆ローカライズコミュニティで使用する Wiki です。
 
 ## このリポジトリについて
 
-Mozilla 関連のドキュメント翻訳リクエストとステータス管理に使うレポジトリです。翻訳リクエストには [Issues](https://github.com/mozilla-japan/translation/issues) を、メモや情報共有にはこの Wiki を、質問や議論は [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/) や [Google Groups](http://groups.google.com/group/mozilla-translations-ja) をご利用ください。
+Mozilla 関連のドキュメント翻訳リクエストとステータス管理や情報共有に使うレポジトリです。翻訳リクエストには [Issues](https://github.com/mozilla-japan/translation/issues) を、メモや情報共有にはこの Wiki を、質問や議論は [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/) や [Google Groups](http://groups.google.com/group/mozilla-translations-ja) をご利用ください。
 
 ## 翻訳のリクエスト
 
@@ -27,7 +27,7 @@ Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.
 開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます:
 * https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview
 
-## Translator チーム
+## Translator / Localizer チーム
 
 GitHub の Issues では important など Labels の設定や他の人のコメントの編集などを行うには権限が必要です。翻訳にご協力いただける方は Translator チームに加えて編集権限 (リポジトリの Push 権限、Wiki や Issues の編集権限) を付与しますので、[dynamis](http://dynamis.jp/) などにコンタクトしてください。
 
