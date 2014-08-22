@@ -1,4 +1,4 @@
-## Firefox OS 翻訳用語集
+## Firefox OS 用語集
 Firefox OS のローカライズやドキュメント翻訳のための用語集です。Mozilla 一般の用語集については [Mozilla 用語集ページ](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary) を参照してください。
 
 
