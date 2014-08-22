@@ -18,6 +18,9 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 
 ## 翻訳ステータス
 
+Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.org の翻訳などの状況は次のページで確認できます:
+* https://l10n.mozilla.org/teams/ja
+
 サポートサイト Mozilla Support (SUMO) のドキュメント翻訳状況は次のページで確認できます:
 * https://support.mozilla.org/ja/localization
 
@@ -27,6 +30,9 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 ## Translator チーム
 
 GitHub の Issues では important など Labels の設定や他の人のコメントの編集などを行うには権限が必要です。翻訳にご協力いただける方は Translator チームに加えて編集権限 (リポジトリの Push 権限、Wiki や Issues の編集権限) を付与しますので、[dynamis](http://dynamis.jp/) などにコンタクトしてください。
+
+Mozilla 製品のローカライズで日本語ロケールのリーダーをしているメンバーなどはこちらに記載されています:
+* https://wiki.mozilla.org/L10n:Teams:ja
 
 
 ## 何かあれば
