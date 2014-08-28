@@ -118,5 +118,6 @@ Firefox OS のローカライズやドキュメント翻訳のための用語集
   * OK: Wi-Fi テザリング (USB テザリング との統一表記)
   * NG: Wi-Fi ホットスポット (NTT Comm の商標違反)
   * NG: Wi-Fi アクセスポイント (長すぎて一部表示に困る)
+  * note: Android では「テザリング」でも iPhone では「インターネット共有」と表記されるなど、キャリア毎に用語を厳密に決めているわけではないらしい。Firefox OS 内で統一されていれば問題ない。
 * Withheld number (dialer)
   * OK: 番号非通知
