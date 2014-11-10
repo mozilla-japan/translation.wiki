@@ -208,6 +208,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: ファイル検索ダイアログ
 * fingerprint
   * OK: フィンガープリント
+* Firefox Developer Edition
+  * OK: Firefox Developer Edition
+  * note: 製品 UI に含まれるブランド名は訳さない
 * Firefox for Android
   * OK: Android 版 Firefox
 * Firefox for Desktop
