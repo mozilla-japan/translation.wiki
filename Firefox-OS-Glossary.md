@@ -47,9 +47,17 @@ Firefox OS のローカライズやドキュメント翻訳のための用語集
 * event (calendar)
   * OK: 予定
   * NG: イベント
+* Firefox Marketplace
+  * OK: Firefox Marketplace
+  * note: ブランド名になるので訳さないでそのまま
 * geolocation
   * NG: 地理位置情報
   * OK: 位置情報
+* Hello (WebRTC chat service)
+  * OK: Hello
+  * NG: こんにちは
+  * NG: Loop
+  * note: ブランド名になるので訳さないでそのまま。Loop は Hello のコードネームだから使わない
 * hold (dialer)
   * OK: 保留
 * home screen
