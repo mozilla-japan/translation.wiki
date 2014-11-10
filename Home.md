@@ -36,9 +36,9 @@ Mozilla 製品のローカライズで日本語ロケールのリーダーをし
 
 ## 翻訳時の用語
 
-翻訳で利用する用語をまとめています。
-[Firefox /　Thunderbird などのMozilla 製品に関する用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
-[Firefox OS に関する用語集](https://github.com/mozilla-japan/translation/wiki/Firefox-OS-Glossary)
+翻訳で利用する用語をまとめているので、ご確認ください。
+* [Firefox /　Thunderbird などのMozilla 製品に関する用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
+* [Firefox OS に関する用語集](https://github.com/mozilla-japan/translation/wiki/Firefox-OS-Glossary)
 
 ## 何かあれば
 
