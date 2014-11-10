@@ -34,6 +34,11 @@ GitHub の Issues では important など Labels の設定や他の人のコメ�
 Mozilla 製品のローカライズで日本語ロケールのリーダーをしているメンバーなどはこちらに記載されています:
 * https://wiki.mozilla.org/L10n:Teams:ja
 
+## 翻訳時の用語
+
+翻訳で利用する用語をまとめています。
+[Firefox /　Thunderbird などのMozilla 製品に関する用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
+[Firefox OS に関する用語集](https://github.com/mozilla-japan/translation/wiki/Firefox-OS-Glossary)
 
 ## 何かあれば
 
