@@ -24,6 +24,9 @@ Firefox OS のローカライズやドキュメント翻訳のための用語集
   * OK: 割込通話
 * Caller ID (dialer)
   * OK: 発信者番号
+* certified app
+  * OK: 認定アプリ
+  * cf.: privileged app
 * Conference call (dialer)
   * OK: グループ通話
   * OK: 会議通話
@@ -62,6 +65,9 @@ Firefox OS のローカライズやドキュメント翻訳のための用語集
   * OK: 保留
 * home screen
   * OK: ホーム画面
+* hosted app
+  * OK: ホスト型アプリ
+  * cf.: packaged app
 * image
   * OK: 画像
 * local
@@ -83,6 +89,9 @@ Firefox OS のローカライズやドキュメント翻訳のための用語集
   * NG: ネット
 * none
   * OK: なし、無し
+* packaged app
+  * OK: パッケージ型アプリ
+  * cf.: hosted app
 * pairing (bluetooth)
   * OK: ペアリング
 * pause
@@ -93,6 +102,9 @@ Firefox OS のローカライズやドキュメント翻訳のための用語集
   * OK: 再生
   * note: 音楽や動画などを再生する場合
   * cf.: pause
+* privileged app
+  * OK: 特権アプリ
+  * cf.: certified app
 * reminder (calendar)
   * OK: アラーム
 * ringtone
