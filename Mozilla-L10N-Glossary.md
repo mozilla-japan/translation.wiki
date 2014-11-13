@@ -202,6 +202,8 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: フィード
 * file picker
   * OK: ファイルピッカー
+* file a bug (file bug)
+  * バグを報告する
 * Find As You Type
   * OK: Find As You Type
 * find file dialog
