@@ -210,6 +210,11 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: ファイル検索ダイアログ
 * fingerprint
   * OK: フィンガープリント
+* Firefox
+  * OK: Firefox
+  * OK: ファイアーフォックス
+  * NG: ファイヤーフォックス
+  * note: デザイン仕様の場合は登録商標マーク ® を右肩につける。固有名詞は原則英語表記。カタカナ表記を伝えるのは新聞記事やニュースの読み上げのルール上でカタカナが必要な場合に限る
 * Firefox Developer Edition
   * OK: Firefox Developer Edition
   * note: 製品 UI に含まれるブランド名は訳さない
@@ -592,6 +597,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * trust certificate autority
   * OK: 認証局を信頼する
   * cf.: certificate autority
+* Thunderbird
+  * OK: Thunderbird
+  * OK: サンダーバード
+  * note: デザイン仕様の場合は ™ マークを右肩につける。固有名詞は原則英語表記。カタカナ表記を伝えるのは新聞記事やニュースの読み上げのルール上でカタカナが必要な場合に限る。
 * tutorial
   * OK: チュートリアル
   * OK: 手順書
