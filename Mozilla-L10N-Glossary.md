@@ -105,6 +105,8 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: server
 * client authentication
   * OK: クライアント認証
+* clone
+  * OK: (ソースコードを)クローンする
 * collected address book (Thunderbird)
   * OK: 記録用アドレス帳
   * NG: 収集アドレス帳
