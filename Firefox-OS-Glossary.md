@@ -92,6 +92,10 @@ Firefox OS のローカライズやドキュメント翻訳のための用語集
 * packaged app
   * OK: パッケージ型アプリ
   * cf.: hosted app
+* operator
+  * OK: 事業者、キャリア
+  * NG: オペレータ
+  * note: (mobile) operatorの略。
 * pairing (bluetooth)
   * OK: ペアリング
 * pause

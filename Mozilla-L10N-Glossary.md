@@ -202,6 +202,8 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: フィード
 * file picker
   * OK: ファイルピッカー
+* file a bug (file bug)
+  * バグを報告する
 * Find As You Type
   * OK: Find As You Type
 * find file dialog
@@ -220,6 +222,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: ファイヤウォール
 * fix
   * OK: 修正
+* flag
+  * OK: フラグ
+  * NG: 旗
+  * note: 旗のアイコンが使われている
 * flexible space
   * OK: 伸縮自在のスペース
   * NG: フレキシブルスペース
@@ -227,10 +233,6 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 分離ウィンドウ
 * footprint
   * OK: フットプリント
-* frag
-  * OK: フラグ
-  * NG: 旗
-  * note: 旗のアイコンが使われている
 * free software
   * OK: フリーソフトウェア
 * from
