@@ -89,13 +89,13 @@ Firefox OS のローカライズやドキュメント翻訳のための用語集
   * NG: ネット
 * none
   * OK: なし、無し
-* packaged app
-  * OK: パッケージ型アプリ
-  * cf.: hosted app
 * operator
   * OK: 事業者、キャリア
   * NG: オペレータ
   * note: (mobile) operatorの略。
+* packaged app
+  * OK: パッケージ型アプリ
+  * cf.: hosted app
 * pairing (bluetooth)
   * OK: ペアリング
 * pause
