@@ -168,6 +168,11 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * drafts
   * OK: 下書き
   * OK: 草稿
+* e10s
+  * OK: e10s、プロセス分離
+  * cf.: electrolysis
+* electrolysis
+  * OK: [electrolysis](https://wiki.mozilla.org/Electrolysis)、プロセス分離
 * email
   * OK: メール
   * NG: 電子メール
