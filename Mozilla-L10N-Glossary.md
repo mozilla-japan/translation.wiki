@@ -459,6 +459,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: プライベートブラウジング
 * Private Browsing with Tracking Protection
   * OK: トラッキング保護つきプライベートブラウジング
+  * note: 機能名称としてではなく説明的に書く場合は「トラッキング保護機能を含むプライベートブラウジング機能」などで良い
   * cf.: Tracking Protection
 * profile
   * OK: プロファイル
