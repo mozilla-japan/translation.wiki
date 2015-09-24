@@ -163,8 +163,14 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * distributor
   * OK: ディストリビュータ
   * cf.: distribution
+* DNT
+  * OK: トラッキング拒否
+  * cf.: Do Not Track
+  * note: HTTP ヘッダについて記述する場合のみ DNT のまま
 * dock (Mac)
   * OK: dock
+* Do Not Track
+  * OK: トラッキング拒否
 * drafts
   * OK: 下書き
   * OK: 草稿
@@ -449,6 +455,11 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * preference
   * OK: 設定
   * cf.: option
+* private browsing
+  * OK: プライベートブラウジング
+* Private Browsing with Tracking Protection
+  * OK: トラッキング保護つきプライベートブラウジング
+  * cf.: Tracking Protection
 * profile
   * OK: プロファイル
   * cf.: global profile, personal profile
@@ -579,6 +590,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: ～toolbar
 * toolbar
   * OK: ツールバー
+* tracking protection
+  * OK: トラッキング保護
+  * cf.: Private Browsing with Tracking Protection
 * training data (Thunderbird)
   * OK: 判別基準データ
   * cf.: junk, not junk, adaptive filter
