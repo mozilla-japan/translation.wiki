@@ -591,6 +591,11 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: ～toolbar
 * toolbar
   * OK: ツールバー
+* tracking
+  * OK: トラッキング
+  * OK: 行動追跡
+  * OK: 追跡
+  * note: 「トラッキング保護」などの機能名があるしある種の用語的にカタカナで「トラッキング」と表記することが多いですが、説明分中ではなるべく日本語を交えて誰でも理解しやすく訳しましょう。
 * tracking protection
   * OK: トラッキング保護
   * cf.: Private Browsing with Tracking Protection
