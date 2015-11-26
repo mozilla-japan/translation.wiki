@@ -397,6 +397,8 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: OOP
   * OK: オブジェクト指向プログラミング
   * cf.: object oriented programming
+* Open Web Apps
+  * OK: Open Web Apps
 * option
   * OK: オプション
   * NG: 設定
