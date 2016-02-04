@@ -9,7 +9,6 @@ Mozilla 関連のドキュメント翻訳リクエストとステータス管理
 Mozilla や Web 技術関連で翻訳して欲しいドキュメントのある方は [Issues に新規登録](https://github.com/mozilla-japan/translation/issues/new) してください。
 Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment には対象ページの URL など訳者にお願いしたいことを自由に書いてください。
 
-
 ## 翻訳ボランティア
 
 翻訳にご協力いただける方は、[未完了の Issues リスト](https://github.com/mozilla-japan/translation/issues?state=open) を確認し、翻訳してみようと思うページがあったらその Issue に翻訳開始しますとコメントを残して翻訳作業を始めてください。  
@@ -26,6 +25,11 @@ Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.
 
 開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます:
 * https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview
+
+## サイト自体の UI 日本語化 (ローカライズ)
+
+SUMO や MDN などのサイトの UI ローカライズは Pontoon というオンラインサービス上で行えるようになってます:
+* https://developer.mozilla.org/ja/docs/Mozilla/Localization/Localizing_with_Pontoon
 
 ## Translator / Localizer チーム
 
