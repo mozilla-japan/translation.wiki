@@ -26,6 +26,20 @@ Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.
 開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます:
 * https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview
 
+## サポートドキュメントサイト (SUMO) の翻訳
+
+SUMO でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
+* https://support.mozilla.org/ja/kb/localize-mozilla-support
+
+## 開発者向け (MDN) の翻訳
+
+MDN でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
+* https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize
+  * MDN ページの翻訳 https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages
+  * How-To ガイド https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto
+  * MDN スタイルガイド https://developer.mozilla.org/ja/docs/Project:MDN/Style_guide
+  * テンプレートについて https://github.com/mozilla-japan/translation/wiki
+
 ## サイト自体の UI 日本語化 (ローカライズ)
 
 SUMO や MDN などのサイトの UI ローカライズは Pontoon というオンラインサービス上で行えるようになってます:
@@ -37,6 +51,9 @@ GitHub の Issues では important など Labels の設定や他の人のコメ�
 
 Mozilla 製品のローカライズで日本語ロケールのリーダーをしているメンバーなどはこちらに記載されています:
 * https://wiki.mozilla.org/L10n:Teams:ja
+
+SUMO で日本語翻訳をしている貢献者リストはこちらになります:
+* https://support.mozilla.org/ja/kb/locales/ja
 
 ## 翻訳時の用語
 
