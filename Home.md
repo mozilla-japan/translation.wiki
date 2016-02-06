@@ -15,13 +15,23 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 翻訳が完了したらまた Issue に翻訳したテキストを公開している URL を書き込むか、翻訳結果を直接コメント欄に書き込むなどしてください。  
 新しい翻訳リクエスト (Issue) が登録されたときに通知を受けるには、このリポジトリ全体を Watch してください。Watch の有効化と解除 (Unwatch) はログインしてからページ上部のボタンで設定できます。
 
-## 翻訳ステータス
+## サポートドキュメントサイト (SUMO) の翻訳
 
-Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.org の翻訳などの状況は次のページで確認できます:
-* [Japanese (ja) Localization Team (Dashboard)](https://l10n.mozilla.org/teams/ja)
+SUMO でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
+* [Mozilla サポートのローカライズ](https://support.mozilla.org/ja/kb/localize-mozilla-support)
 
 サポートサイト Mozilla Support (SUMO) のドキュメント翻訳状況は次のページで確認できます:
 * [SUMO - L10N ダッシュボード](https://support.mozilla.org/ja/localization)
+
+## 開発者向け (MDN) の翻訳
+
+MDN でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
+* [Firefox OS コミュニティ - Mozillaドキュメント翻訳の始め方](http://fxos.org/hacks/mdn_doc_fest/)
+* [MDN - MDN でのローカライズ](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize)
+  * [MDN - MDN ページの翻訳](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages)
+  * [MDN - How-To ガイド](https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto)
+  * [MDN - MDN スタイルガイド](https://developer.mozilla.org/ja/docs/Project:MDN/Style_guide)
+  * [MDN - テンプレートについて](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
 
 開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます。特に翻訳優先度 (需要) が高い記事の翻訳状況はセクション毎のステータスページで最優先記事としてまとめられています:
 * [MDN - documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status)
@@ -37,20 +47,13 @@ Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.
   * [MDN - Marketplace documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Marketplace)
   * [MDN - Glossary documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Glossary)
 
-## サポートドキュメントサイト (SUMO) の翻訳
+## その他の翻訳
 
-SUMO でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
-* [Mozilla サポートのローカライズ](https://support.mozilla.org/ja/kb/localize-mozilla-support)
+Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはこちらをご覧ください:
+* [modest - ドキュメント翻訳](https://dev.mozilla.jp/project/translation/)
 
-## 開発者向け (MDN) の翻訳
-
-MDN でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
-* [Firefox OS コミュニティ - Mozillaドキュメント翻訳の始め方](http://fxos.org/hacks/mdn_doc_fest/)
-* [MDN - MDN でのローカライズ](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize)
-  * [MDN - MDN ページの翻訳](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages)
-  * [MDN - How-To ガイド](https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto)
-  * [MDN - MDN スタイルガイド](https://developer.mozilla.org/ja/docs/Project:MDN/Style_guide)
-  * [MDN - テンプレートについて](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
+Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.org の翻訳などの状況は次のページで確認できます:
+* [Japanese (ja) Localization Team (Dashboard)](https://l10n.mozilla.org/teams/ja)
 
 ## サイト自体の UI 日本語化 (ローカライズ)
 
