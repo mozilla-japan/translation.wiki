@@ -18,13 +18,13 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 ## 翻訳ステータス
 
 Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.org の翻訳などの状況は次のページで確認できます:
-* https://l10n.mozilla.org/teams/ja
+* [Japanese (ja) Localization Team (Dashboard)](https://l10n.mozilla.org/teams/ja)
 
 サポートサイト Mozilla Support (SUMO) のドキュメント翻訳状況は次のページで確認できます:
-* https://support.mozilla.org/ja/localization
+* [SUMO - L10N ダッシュボード](https://support.mozilla.org/ja/localization)
 
 開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます:
-* https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview
+* [MDN - documentation status - Overview](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview)
 
 ## サポートドキュメントサイト (SUMO) の翻訳
 
@@ -34,7 +34,7 @@ SUMO でのドキュメント翻訳の仕方についてはこちらをご覧下
 ## 開発者向け (MDN) の翻訳
 
 MDN でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
-* Firefox OS コミュニティ - [Mozillaドキュメント翻訳の始め方](http://fxos.org/hacks/mdn_doc_fest/)
+* [Firefox OS コミュニティ - Mozillaドキュメント翻訳の始め方](http://fxos.org/hacks/mdn_doc_fest/)
 * [MDN - MDN でのローカライズ](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize)
   * [MDN - MDN ページの翻訳](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages)
   * [MDN - How-To ガイド](https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto)
