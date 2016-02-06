@@ -29,16 +29,17 @@ Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.
 ## サポートドキュメントサイト (SUMO) の翻訳
 
 SUMO でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
-* https://support.mozilla.org/ja/kb/localize-mozilla-support
+* [Mozilla サポートのローカライズ](https://support.mozilla.org/ja/kb/localize-mozilla-support)
 
 ## 開発者向け (MDN) の翻訳
 
 MDN でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
-* https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize
-  * MDN ページの翻訳 https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages
-  * How-To ガイド https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto
-  * MDN スタイルガイド https://developer.mozilla.org/ja/docs/Project:MDN/Style_guide
-  * テンプレートについて https://github.com/mozilla-japan/translation/wiki
+* Firefox OS コミュニティ - [Mozillaドキュメント翻訳の始め方](http://fxos.org/hacks/mdn_doc_fest/)
+* [MDN - MDN でのローカライズ](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize)
+  * [MDN - MDN ページの翻訳](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages)
+  * [MDN - How-To ガイド](https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto)
+  * [MDN - MDN スタイルガイド](https://developer.mozilla.org/ja/docs/Project:MDN/Style_guide)
+  * [MDN - テンプレートについて](https://github.com/mozilla-japan/translation/wiki)
 
 ## サイト自体の UI 日本語化 (ローカライズ)
 
