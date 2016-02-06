@@ -39,7 +39,7 @@ MDN でのドキュメント翻訳の仕方についてはこちらをご覧下�
   * [MDN - MDN ページの翻訳](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages)
   * [MDN - How-To ガイド](https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto)
   * [MDN - MDN スタイルガイド](https://developer.mozilla.org/ja/docs/Project:MDN/Style_guide)
-  * [MDN - テンプレートについて](https://github.com/mozilla-japan/translation/wiki)
+  * [MDN - テンプレートについて](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
 
 ## サイト自体の UI 日本語化 (ローカライズ)
 
@@ -70,6 +70,12 @@ SUMO で日本語翻訳をしている貢献者リストはこちらになりま
   * 類語辞書: [goo 辞書 - 類語辞書](http://dictionary.goo.ne.jp/thsrs/)
 * 拡張機能・アドオン
   * [英辞郎 on the WEB](https://addons.mozilla.org/ja/firefox/addon/eijirou/)
+
+## アプリの UI 翻訳
+
+Firefox や Thunderbird などの
+
+* https://github.com/mozilla-japan/gecko-l10n
 
 ## 何かあれば
 
