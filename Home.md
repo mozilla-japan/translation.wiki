@@ -84,6 +84,7 @@ SUMO で日本語翻訳をしている貢献者リストはこちらになりま
   * 類語辞書: [goo 辞書 - 類語辞書](http://dictionary.goo.ne.jp/thsrs/)
 * 拡張機能・アドオン
   * [英辞郎 on the WEB](https://addons.mozilla.org/ja/firefox/addon/eijirou/)
+  * [S3.Google Translator](https://addons.mozilla.org/ja/firefox/addon/s3google-translator/)
 
 ## アプリのローカライズ
 
