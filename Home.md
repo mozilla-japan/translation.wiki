@@ -23,8 +23,19 @@ Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.
 サポートサイト Mozilla Support (SUMO) のドキュメント翻訳状況は次のページで確認できます:
 * [SUMO - L10N ダッシュボード](https://support.mozilla.org/ja/localization)
 
-開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます:
+開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます。特に翻訳優先度 (需要) が高い記事の翻訳状況はセクション毎のステータスページで最優先記事としてまとめられています:
+* [MDN - documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status)
 * [MDN - documentation status - Overview](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview)
+  * [MDN - Firefox documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Firefox)
+  * [MDN - DevTools documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/DevTools)
+  * [MDN - Game development documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Games)
+  * [MDN - HTML documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/HTML)
+  * [MDN - CSS documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/CSS)
+  * [MDN - JavaScript documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/JavaScript)
+  * [MDN - Firefox OS documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Firefox_OS)
+  * [MDN - Apps documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Apps)
+  * [MDN - Marketplace documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Marketplace)
+  * [MDN - Glossary documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Glossary)
 
 ## サポートドキュメントサイト (SUMO) の翻訳
 
