@@ -62,6 +62,15 @@ SUMO で日本語翻訳をしている貢献者リストはこちらになりま
 * [Firefox /　Thunderbird などのMozilla 製品に関する用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
 * [Firefox OS に関する用語集](https://github.com/mozilla-japan/translation/wiki/Firefox-OS-Glossary)
 
+## 翻訳に便利なツールとサービス
+
+* 辞書系サービス
+  * 英日・日英辞書: [英辞朗 on the WEB](http://www.alc.co.jp/)
+  * 類語・シソーラス: [weblio](http://thesaurus.weblio.jp/)
+  * 類語辞書: [goo 辞書 - 類語辞書](http://dictionary.goo.ne.jp/thsrs/)
+* 拡張機能・アドオン
+  * [英辞郎 on the WEB](https://addons.mozilla.org/ja/firefox/addon/eijirou/)
+
 ## 何かあれば
 
 何かあればフォーラムや Google Groups で聞いてください。
