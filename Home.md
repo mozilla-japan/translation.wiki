@@ -85,9 +85,9 @@ SUMO で日本語翻訳をしている貢献者リストはこちらになりま
 * 拡張機能・アドオン
   * [英辞郎 on the WEB](https://addons.mozilla.org/ja/firefox/addon/eijirou/)
 
-## アプリの UI 翻訳
+## アプリのローカライズ
 
-Firefox や Thunderbird などの
+Firefox や Thunderbird などのアプリケーションのユーザインターフェイスを日本語化 (ローカライズ) することに興味がある方はこちらをご覧ください:
 
 * https://github.com/mozilla-japan/gecko-l10n
 
