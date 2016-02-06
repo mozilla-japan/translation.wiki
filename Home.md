@@ -44,17 +44,17 @@ MDN でのドキュメント翻訳の仕方についてはこちらをご覧下�
 ## サイト自体の UI 日本語化 (ローカライズ)
 
 SUMO や MDN などのサイトの UI ローカライズは Pontoon というオンラインサービス上で行えるようになってます:
-* https://developer.mozilla.org/ja/docs/Mozilla/Localization/Localizing_with_Pontoon
+* [Pontoon でローカライズする](https://developer.mozilla.org/ja/docs/Mozilla/Localization/Localizing_with_Pontoon)
 
 ## Translator / Localizer チーム
 
 GitHub の Issues では important など Labels の設定や他の人のコメントの編集などを行うには権限が必要です。翻訳にご協力いただける方は Translator チームに加えて編集権限 (リポジトリの Push 権限、Wiki や Issues の編集権限) を付与しますので、[dynamis](http://dynamis.jp/) などにコンタクトしてください。
 
 Mozilla 製品のローカライズで日本語ロケールのリーダーをしているメンバーなどはこちらに記載されています:
-* https://wiki.mozilla.org/L10n:Teams:ja
+* [Mozilla Wiki - L10n:Teams:ja](https://wiki.mozilla.org/L10n:Teams:ja)
 
 SUMO で日本語翻訳をしている貢献者リストはこちらになります:
-* https://support.mozilla.org/ja/kb/locales/ja
+* [SUMO - ja L10N チーム](https://support.mozilla.org/ja/kb/locales/ja)
 
 ## 翻訳時の用語
 
