@@ -47,6 +47,12 @@ MDN でのドキュメント翻訳の仕方についてはこちらをご覧下�
   * [MDN - Marketplace documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Marketplace)
   * [MDN - Glossary documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Glossary)
 
+初めて翻訳する人向けにオススメのページとしては、記事として短く、技術的にさほど難しくなく、MDN 固有のマクロも少ないものがオススメなので、用語集、入門者向けのページ、Guide タグの付いているページなどが良いかもしれません:
+* [MDN - Glossary](https://developer.mozilla.org/docs/Glossary) - [英語原文](https://developer.mozilla.org/en-US/docs/Glossary)
+* [MDN - Web を学ぶ](https://developer.mozilla.org/Learn) - [英語原文](https://developer.mozilla.org/en-US/Learn
+)
+* [MDN - Guide タグの付いている記事](https://developer.mozilla.org/en-US/docs/tag/Guide)
+
 ## その他の翻訳
 
 Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはこちらをご覧ください:
