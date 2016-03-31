@@ -79,11 +79,14 @@ SUMO で日本語翻訳をしている貢献者リストはこちらになりま
 ## 翻訳時の用字・用語
 
 翻訳で利用する用語は次のページにまとめています。
-* [Firefox / Thunderbird などのMozilla 製品に関する用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
-* [Firefox OS に関する用語集](https://github.com/mozilla-japan/translation/wiki/Firefox-OS-Glossary)
+* [Firefox / Thunderbird などのMozilla 製品に関する用語集](Mozilla-L10N-Glossary)
+* [Firefox OS に関する用語集](Firefox-OS-Glossary)
+
+用字・用語などの表記ガイドラインは mozilla.jp のものを参考にしてください:
+* [表記ガイドライン](Editorial-Guideline)
 
 製品の日本語化 (ローカライズ) に関する表記ガイドラインも参考にしてください:
-* [L10N ガイドライン](https://github.com/mozilla-japan/translation/wiki/L10N-Guideline)
+* [L10N ガイドライン](L10N-Guideline)
 
 ## 翻訳に便利なツールとサービス
 
