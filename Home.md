@@ -76,11 +76,14 @@ Mozilla 製品のローカライズで日本語ロケールのリーダーをし
 SUMO で日本語翻訳をしている貢献者リストはこちらになります:
 * [SUMO - ja L10N チーム](https://support.mozilla.org/ja/kb/locales/ja)
 
-## 翻訳時の用語
+## 翻訳時の用字・用語
 
-翻訳で利用する用語をまとめているので、ご確認ください。
+翻訳で利用する用語は次のページにまとめています。
 * [Firefox / Thunderbird などのMozilla 製品に関する用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
 * [Firefox OS に関する用語集](https://github.com/mozilla-japan/translation/wiki/Firefox-OS-Glossary)
+
+製品の日本語化 (ローカライズ) に関する表記ガイドラインも参考にしてください:
+* [L10N ガイドライン](https://github.com/mozilla-japan/translation/wiki/L10N-Guideline)
 
 ## 翻訳に便利なツールとサービス
 
