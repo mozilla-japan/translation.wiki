@@ -53,6 +53,13 @@ MDN でのドキュメント翻訳の仕方についてはこちらをご覧下�
 )
 * [MDN - Guide タグの付いている記事](https://developer.mozilla.org/en-US/docs/tag/Guide)
 
+## 開発者向けブログの翻訳
+
+Mozilla 公式の技術系ブログとしてはコードの書き方などをしっかり説明する [Mozilla Hacks ブログ](https://hacks.mozilla.org/) と、プロジェクト概要などあまりコードよりではない解説をする [Mozilla Tech (Medium)](https://medium.com/mozilla-tech) があります。いずれも注目度の高い記事が多くありますので (他の人と作業が被るのを避けるため) [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
+
+Hacks ブログの記事の翻訳についてはこちらをご覧ください:
+* [modest - Mozilla Hacks ブログ翻訳](https://dev.mozilla.jp/project/hacksmozillaorg/)
+
 ## その他の翻訳
 
 Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはこちらをご覧ください:
