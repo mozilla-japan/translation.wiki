@@ -503,6 +503,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 退行テスト
   * NG: 回帰テスト
   * NG: リグレッションテスト
+* repository
+  * OK: リポジトリ
+  * NG: レポジトリ
 * return receipt (Thunderbird)
   * OK: 開封確認
   * OK: 受信確認
