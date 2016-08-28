@@ -342,6 +342,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: URL
   * NG: 場所
   * note: URL を指さない場合は文脈に応じて他の訳語も使用可能。
+* log in
+  * OK: ログイン
+  * NG: サインイン
 * LP
   * OK: LP
   * NG: 言語パック
@@ -532,6 +535,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * signing certificate
   * OK: 署名証明書
   * cf.: signature certificate
+* sign in
+  * OK: ログイン
+  * NG: サインイン
 * signon
   * OK: サインオン
   * cf.: single signon
