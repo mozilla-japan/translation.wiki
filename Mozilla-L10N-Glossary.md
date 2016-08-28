@@ -1,5 +1,5 @@
 ## Mozilla 用語集
-Firefox, Thunderbird など Mozilla 製品の日本語化や関連ドキュメントでの用語の統一性を保つため、訳語として何を選んでいるか代表的な用語について簡単な一覧を作成しています。専門用語以外にもドキュメント作成者や訳者の参考になるものを併せて収録しておりますので、Mozilla 関連訳語集としてもご利用頂けます。
+Firefox、Thunderbird など Mozilla 製品の日本語化や関連ドキュメントでの用語の統一性を保つため、訳語として何を選んでいるか代表的な用語について簡単な一覧を作成しています。専門用語以外にもドキュメント作成者や訳者の参考になるものを併せて収録しておりますので、Mozilla 関連訳語集としてもご利用いただけます。
 
 Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご自由に編集してください。編集権限がない場合は [dynamis](https://github.com/dynamis) などにリクエストしてください。
 
@@ -15,14 +15,14 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 ### 用語集
 
 * ～manager
-  * OK: ～マネージャ
+  * OK: ～マネージャー
 * ～toolbar
   * OK: ～ツールバー
 * activity indicator
   * OK: 読み込み中アイコン
-  * NG: アクティビティインジケータ
+  * NG: アクティビティインジケーター
 * adaptive filter (Thunderbird)
-  * OK: 学習フィルタ
+  * OK: 学習フィルター
   * cf.: junk, not junk, training data
 * additional email
   * OK: 別のメールアドレス
@@ -35,7 +35,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: オートスクロール
   * cf.: smooth scrolling
 * binary
-  * OK: バイナリ
+  * OK: バイナリー
 * bonsai
   * OK: Bonsai
 * bookmark (Firefox)
@@ -52,14 +52,14 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * Win/Linux: 参照
   * Mac: 選択
 * browser
-  * OK: ブラウザ
+  * OK: ブラウザー
 * build
   * OK: ビルド
 * button
   * OK: ボタン
 * CA
   * OK: 認証局
-  * cf.: certificate autority
+  * cf.: certificate authority
 * caret
   * OK: キャレット
   * NG: カーソル
@@ -70,18 +70,18 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * certificate
   * OK: 証明書
   * cf.: encryption certificate, signing certificate
-* certificate autority
+* certificate authority
   * OK: 認証局
   * cf.: certificate
 * certificate revocation list
   * OK: 証明書失効リスト
   * NG: 証明書破棄リスト
-  * cf.: certificate, certificate autority
+  * cf.: certificate, certificate authority
   * note: "証明書破棄リスト" と訳されることも少なくないが、意味的には失効のほうが適切と思われる。
-* charcter encoding
+* character encoding
   * OK: 文字エンコーディング
   * NG: 文字エンコード
-  * cf.: encoging
+  * cf.: encoding
 * check
   * OK: 確認
   * OK: 調べる
@@ -98,7 +98,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * chrome
   * OK: chrome
   * OK: クロム
-  * note: UI 部分を指すギーク用語。Firefox では UI 部分の他、特権を持っている(コンテンツではなく)ブラウザ側を指す用語でもある。Google Chrome は Firefox のエンジニアが Google に移って作り直したブラウザだから馴染みのあった Chrome という用語が (UI 大事にしたいという意味も込めて) 採用されたもの思われる。
+  * note: UI 部分を指すギーク用語。Firefox では UI 部分の他、特権を持っている (コンテンツではなく) ブラウザ側を指す用語でもある。Google Chrome は Firefox のエンジニアが Google に移って作り直したブラウザだから馴染みのあった Chrome という用語が (UI 大事にしたいという意味も込めて) 採用されたもの思われる。
   * note: カタカナ表記としてはクロームのほうが正しいという説もあるが不明。
 * client
   * OK: クライアント
@@ -114,8 +114,8 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * comma
   * OK: カンマ
   * NG: コンマ
-  * note: MS Officeなどでの慣例に合わせる
-* commandline
+  * note: MS Office などでの慣例に合わせる
+* command line
   * OK: コマンドライン
 * component
   * OK: コンポーネント
@@ -152,7 +152,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * device
   * OK: デバイス
   * OK: 端末
-  * note: 「端末」は、Firefox OS や Sync で操作主体となるコンピュータや携帯端末を指す場合に使う。
+  * note: 「端末」は、Firefox OS や Sync で操作主体となるコンピューターや携帯端末を指す場合に使う。
 * digital signature
   * OK: 電子署名
 * display name
@@ -161,7 +161,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: ディストリビューション
   * cf.: distributor
 * distributor
-  * OK: ディストリビュータ
+  * OK: ディストリビューター
   * cf.: distribution
 * DNT
   * OK: トラッキング拒否
@@ -184,12 +184,12 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: 電子メール
 * encode
   * OK: エンコード (動画など)
-* encoging
+* encoding
   * OK: エンコーディング
   * OK: 文字エンコーディング
   * NG: エンコード
   * note: character encoding のことを指している場合、日本語では補完的に「文字エンコーディング」と訳出することもある
-  * cf.: charcter encoding
+  * cf.: character encoding
 * encryption certificate
   * OK: 暗号化証明書
   * cf.: signature certificate
@@ -202,7 +202,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: entity
 * evaluation object (Debugger)
   * OK: 評価オブジェクト
-  * note: eval コマンドに於いて自身は this、親は実行スコープとされるオブジェクト。
+  * note: eval コマンドにおいて自身は this、親は実行スコープとされるオブジェクト。
 * event
   * OK: イベント
 * extension
@@ -259,7 +259,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * future breakpoint (Debugger)
   * OK: 予定ブレークポイント
   * cf.: breakpoint, hard breakpoint
-  * note: 読み込み前(解放後)のファイルや実行コードのない行に設定されたもの。
+  * note: 読み込み前 (解放後) のファイルや実行コードのない行に設定されたもの。
 * global
   * OK: global
   * OK: グローバル
@@ -317,10 +317,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: tutorial
 * issued by
   * OK: 認証元
-  * cf.: certificate autority
+  * cf.: certificate authority
 * issued for
   * OK: 認証対象
-  * cf.: certificate autority
+  * cf.: certificate authority
 * junk
   * OK: 迷惑メール
   * cf.: not junk, junk status
@@ -348,18 +348,18 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: language package
 * mailing list (Thunderbird)
   * OK: アドレスリスト
-  * note: いわゆるメーリングリストとは異なり複数人数への配信をするのではなく単にフォルダのようにメールアドレスのリスト化をするだけの場合
+  * note: いわゆるメーリングリストとは異なり複数人数への配信をするのではなく単にフォルダーのようにメールアドレスのリスト化をするだけの場合
 * master password
   * OK: マスターパスワード
 * memory
-  * OK: メモリ
+  * OK: メモリー
 * menu item
   * OK: メニュー項目
 * message area (Thunderbird)
   * OK: メッセージ領域
 * meta comment (Debugger)
   * OK: 命令コメント
-  * note: //@JSD_DIRECTIVE の特殊なコメント。コード中で予めブレークポイントを指定したり出来る。
+  * note: //@JSD_DIRECTIVE の特殊なコメント。コード中で予めブレークポイントを指定したりできる。
 * MF
   * OK: Mozilla Foundation
 * milestone
@@ -404,17 +404,17 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: 設定
   * cf.: preference
 * other users namespace
-  * OK: 他のユーザの名前空間
+  * OK: 他のユーザーの名前空間
   * cf.: personal namespace, shared namespace
 * out of memory
-  * OK: メモリ不足
+  * OK: メモリー不足
 * pager
   * OK: ポケットベル
 * path
   * OK: パス
 * pc (Debugger)
   * OK: pc
-  * OK: プログラムカウンタ
+  * OK: プログラムカウンター
   * cf.: program counter
 * PCDATA
   * OK: PCDATA
@@ -431,7 +431,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 個人名前空間
   * cf.: shared namespace, other users namespace
 * personal profile
-  * OK: ユーザプロファイル
+  * OK: ユーザープロファイル
   * cf.: global profile
 * plain text
   * OK: プレーンテキスト
@@ -440,7 +440,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * policy
   * OK: ポリシー
   * OK: 方針
-  * cf.: treadmark policy
+  * cf.: trademark policy
 * popup block
   * OK: ポップアップブロック
 * pop up menu
@@ -467,7 +467,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: プロファイル
   * cf.: global profile, personal profile
 * program counter
-  * OK: プログラムカウンタ
+  * OK: プログラムカウンター
   * cf.: pc
 * property
   * Win/Linus: プロパティ
@@ -508,7 +508,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 実行時の
   * OK: ランタイム
 * saved search folder (Thunderbird)
-  * OK: 検索フォルダ
+  * OK: 検索フォルダー
 * screen name
   * OK: スクリーンネーム
   * note: AIM などでの用語に合わせる
@@ -521,7 +521,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 送信者
   * cf.: from, recipient
 * server
-  * OK: サーバ
+  * OK: サーバー
   * cf.: host
 * shared namespace
   * OK: 共有名前空間
@@ -550,7 +550,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 解決策
   * OK: 解
 * spacer
-  * OK: スペーサ
+  * OK: スペーサー
 * spam
   * OK: 迷惑メール
   * cf.: junk
@@ -558,7 +558,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 迷惑メール
   * cf.: junk
 * special folder (Thunderbird)
-  * OK: 特別なフォルダ
+  * OK: 特別なフォルダー
   * cf.: drafts, inbox, trash
 * Standard Units
   * OK: 国際単位系
@@ -623,9 +623,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * trust certificate
   * OK: 証明書を信頼する
   * cf.: certificate
-* trust certificate autority
+* trust certificate authority
   * OK: 認証局を信頼する
-  * cf.: certificate autority
+  * cf.: certificate authority
 * Thunderbird
   * OK: Thunderbird
   * OK: サンダーバード
@@ -638,7 +638,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: introduction
 * UI
   * OK: UI
-  * OK: ユーザインターフェイス
+  * OK: ユーザーインターフェイス
   * cf.: user interface
 * uninstall
   * OK: 削除
@@ -647,13 +647,13 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 更新
   * OK: アップデート
 * user
-  * OK: ユーザ
+  * OK: ユーザー
 * user interface
-  * OK: ユーザインターフェイス
+  * OK: ユーザーインターフェイス
   * cf.: interface
 * validate
   * OK: 検証
-  * cf.: certificate, certificate autority
+  * cf.: certificate, certificate authority
 * view
   * OK: ビュー
   * note: ビューはビュー。(^^; ウィンドウと区別して用いられていることに注意。
@@ -671,7 +671,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: ウィジェット
   * NG: ウィジット
 * window manager
-  * OK: ウィンドウマネージャ
+  * OK: ウィンドウマネージャー
 * workaround
   * OK: 次善策
   * OK: 妥協案
