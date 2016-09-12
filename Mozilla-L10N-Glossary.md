@@ -16,6 +16,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 
 * ～manager
   * OK: ～マネージャー
+  * NG: ～マネージャ
 * ～toolbar
   * OK: ～ツールバー
 * activity indicator
@@ -23,6 +24,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: アクティビティインジケーター
 * adaptive filter (Thunderbird)
   * OK: 学習フィルター
+  * NG: 学習フィルタ
   * cf.: junk, not junk, training data
 * additional email
   * OK: 別のメールアドレス
@@ -36,6 +38,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: smooth scrolling
 * binary
   * OK: バイナリー
+  * NG: バイナリ
 * bonsai
   * OK: Bonsai
 * bookmark (Firefox)
@@ -53,6 +56,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * Mac: 選択
 * browser
   * OK: ブラウザー
+  * NG: ブラウザ
 * build
   * OK: ビルド
 * button
@@ -166,6 +170,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: distributor
 * distributor
   * OK: ディストリビューター
+  * NG: ディストリビュータ
   * cf.: distribution
 * DNT
   * OK: トラッキング拒否
@@ -361,6 +366,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: マスターパスワード
 * memory
   * OK: メモリー
+  * NG: メモリ
 * menu item
   * OK: メニュー項目
 * message area (Thunderbird)
@@ -423,6 +429,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * pc (Debugger)
   * OK: pc
   * OK: プログラムカウンター
+  * NG: プログラムカウンタ
   * cf.: program counter
 * PCDATA
   * OK: PCDATA
@@ -476,6 +483,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: global profile, personal profile
 * program counter
   * OK: プログラムカウンター
+  * NG: プログラムカウンタ
   * cf.: pc
 * property
   * Win/Linus: プロパティ
@@ -520,6 +528,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: ランタイム
 * saved search folder (Thunderbird)
   * OK: 検索フォルダー
+  * NG: 検索フォルダ
 * screen name
   * OK: スクリーンネーム
   * note: AIM などでの用語に合わせる
@@ -533,6 +542,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * cf.: from, recipient
 * server
   * OK: サーバー
+  * NG: サーバ
   * cf.: host
 * shared namespace
   * OK: 共有名前空間
@@ -687,6 +697,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: ウィジット
 * window manager
   * OK: ウィンドウマネージャー
+  * NG: ウィンドウマネージャ
 * workaround
   * OK: 次善策
   * OK: 妥協案
