@@ -159,6 +159,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * default
   * Win/Linux: 既定(の)
   * Mac: デフォルト
+* description
+  * OK: 説明
+  * OK: 解説
 * device
   * OK: デバイス
   * OK: 端末
@@ -376,6 +379,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * meta comment (Debugger)
   * OK: 命令コメント
   * note: //@JSD_DIRECTIVE の特殊なコメント。コード中で予めブレークポイントを指定したりできる。
+* method
+  * OK: メソッド
+  * OK: 方法
+  * note: JavaScript 等のプログラミングで用いる場合は「メソッド」。何らかの手段を表す場合は「方法」。
 * MF
   * OK: Mozilla Foundation
 * milestone
@@ -419,6 +426,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: オプション
   * NG: 設定
   * cf.: preference
+* optional
+  * OK: 任意
+  * NG: オプション
+  * cf.: parameter
 * other users namespace
   * OK: 他のユーザーの名前空間
   * cf.: personal namespace, shared namespace
@@ -426,6 +437,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: メモリー不足
 * pager
   * OK: ポケットベル
+* parameter
+  * OK: 引数
+  * OK: パラメーター
+  * note: 関数に与える変数は「引数」
 * path
   * OK: パス
 * pc (Debugger)
@@ -590,6 +605,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * Standard Units
   * OK: 国際単位系
   * cf.: the international system of units
+* Syntax
+  * OK: 構文
+  * NG: シンタックス
 * tabbed browsing
   * OK: タブブラウズ
   * OK: タブブラウジング
@@ -638,10 +656,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * trash
   * Win/Linus: ごみ箱
   * Mac: ゴミ箱
-* treadmark
+* trademark
   * OK: 商標
-  * cf.: treadmark policy
-* treadmark policy
+  * cf.: trademark policy
+* trademark policy
   * OK: 商標ポリシー
 * tree
   * OK: ツリー (リポジトリや技術用語)
