@@ -121,6 +121,8 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * note: MS Office などでの慣例に合わせる
 * command line
   * OK: コマンドライン
+* community
+  * OK: コミュニティ
 * component
   * OK: コンポーネント
   * NG: 拡張機能やテーマ
