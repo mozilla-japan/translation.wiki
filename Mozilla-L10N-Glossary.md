@@ -392,6 +392,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: マイルストーン
 * MJ
   * OK: Mozilla Japan
+* monitor
+  * OK: モニター
+  * NG: モニタ
 * Mozilla Foundation
   * OK: Mozilla Foundation
 * mozilla.org
