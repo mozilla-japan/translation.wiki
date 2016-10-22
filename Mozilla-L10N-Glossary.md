@@ -705,6 +705,8 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * validate
   * OK: 検証
   * cf.: certificate, certificate authority
+* vendor prefix
+  * OK: ベンダープレフィックス
 * view
   * OK: ビュー
   * note: ビューはビュー。(^^; ウィンドウと区別して用いられていることに注意。
