@@ -153,6 +153,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 暗号化方法
 * datasource
   * OK: データソース
+* debugger
+  * OK: デバッガー
+  * NG: デバッガ
 * deck
   * OK: デック
   * OK: デッキ
