@@ -25,13 +25,14 @@ SUMO でのドキュメント翻訳の仕方についてはこちらをご覧下
 
 ## 開発者向け (MDN) の翻訳
 
-MDN でのドキュメント翻訳の仕方についてはこちらをご覧下さい:
+MDN でのドキュメント翻訳の仕方や支援ツールについてはこちらをご覧下さい:
 * [Firefox OS コミュニティ - Mozillaドキュメント翻訳の始め方](http://fxos.org/hacks/mdn_doc_fest/)
 * [MDN - MDN でのローカライズ](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize)
   * [MDN - MDN ページの翻訳](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages)
   * [MDN - How-To ガイド](https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto)
   * [MDN - MDN スタイルガイド](https://developer.mozilla.org/ja/docs/Project:MDN/Style_guide)
   * [MDN - テンプレートについて](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
+* [MDN 翻訳お役立ちツール](https://github.com/mozilla-japan/translation/tree/master/MDN)
 
 開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます。特に翻訳優先度 (需要) が高い記事の翻訳状況はセクション毎のステータスページで最優先記事としてまとめられています:
 * [MDN - documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status)
