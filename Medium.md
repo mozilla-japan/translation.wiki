@@ -27,6 +27,9 @@ Mozilla 公式ブログや Medium などの記事を翻訳される際には、M
   * Publish メニューの中で記事にタグ付けが可能です。特にタグの使用に関するルールはありません。既存記事も参考にしながら適当にタグ付けしてください。
 * 公開する
   * Publish! DONE!
+  * [mozilla.jp トップページ](https://www.mozilla.jp) の「最新情報」欄からリンクされます
+* 広める
+  * Twitter, Facebook などで翻訳記事を紹介しましょう！
 
 
 ### Medium に関する一般的な注意
