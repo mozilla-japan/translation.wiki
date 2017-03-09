@@ -44,13 +44,15 @@ Medium は一般的なブログやソーシャルサービスとは少し異な�
   * [メインブログ](https://blog.mozilla.org/)
   * [Press Center](https://blog.mozilla.org/press/)
   * [Future Releases](https://blog.mozilla.org/futurereleases/)
-  * [Mozilla Hacks](https://hacks.mozilla.org/)
   * [Mozilla Research](https://blog.mozilla.org/research/)
-  * [JavaScript](https://blog.mozilla.org/javascript/)
   * [Addons](https://blog.mozilla.org/addons/)
   * [Security](https://blog.mozilla.org/security/)
-  * [Servo](https://blog.servo.org/)
   * [about:community](https://blog.mozilla.org/community/)
 * Mozilla の Medium Publications
   * [Mozilla Tech](https://medium.com/mozilla-tech)
   * [Mozilla Open Innovation](https://medium.com/mozilla-open-innovation)
+* エンジニア向けのブログや Medium
+  * ソースコードを交えた解説や高度な技術的な説明がメインのブログについては Medium よりも [modest への掲載](https://dev.mozilla.jp/project/translation/) をオススメしています。
+  * [Mozilla Hacks](https://hacks.mozilla.org/)
+  * [JavaScript](https://blog.mozilla.org/javascript/)
+  * [Servo](https://blog.servo.org/)
