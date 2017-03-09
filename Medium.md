@@ -9,7 +9,7 @@ Mozilla 公式ブログや Medium などの記事を翻訳される際には、M
 ### 公開までのワークフロー
 
 * 草稿を書き始める
-  * トップページから「Write a story」をクリックしてください
+  * トップページで「[Write a story](https://medium.com/new-story)」を、他のページであればユーザのアイコンをクリックしてでるサブニュー「[New story](https://medium.com/new-story)」を選択してください。
 * 草稿を [mozilla-japan Publication](https://medium.com/mozilla-japan) に追加する
   *「･･･」ボタンのサブメニュー「Add to publication」で mozilla-japan を選択してください ([サポート記事参照](https://help.medium.com/hc/en-us/articles/213904978-Add-to-publication))
   * 草稿を Publication に追加した時点で、Editor グループのメンバーが閲覧可能になり、草稿のレビューが受けられるようになります。
