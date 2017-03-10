@@ -35,17 +35,9 @@ MDN でのドキュメント翻訳の仕方や支援ツールについてはこ�
 
 開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます。特に翻訳優先度 (需要) が高い記事の翻訳状況はセクション毎のステータスページで最優先記事としてまとめられています:
 * [MDN - documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status)
-* [MDN - documentation status - Overview](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview)
-  * [MDN - Firefox documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Firefox)
-  * [MDN - DevTools documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/DevTools)
-  * [MDN - Game development documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Games)
-  * [MDN - HTML documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/HTML)
-  * [MDN - CSS documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/CSS)
-  * [MDN - JavaScript documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/JavaScript)
-  * [MDN - Firefox OS documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Firefox_OS)
-  * [MDN - Apps documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Apps)
-  * [MDN - Marketplace documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Marketplace)
-  * [MDN - Glossary documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Glossary)
+  * [Overview (UI ローカライズ、エラー、ドキュメント)](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview)
+  * [Firefox](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Firefox), [DevTools](https://developer.mozilla.org/ja/docs/MDN/Doc_status/DevTools), [Game development](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Games)
+  * [HTML](https://developer.mozilla.org/ja/docs/MDN/Doc_status/HTML), [CSS](https://developer.mozilla.org/ja/docs/MDN/Doc_status/CSS), [JavaScript](https://developer.mozilla.org/ja/docs/MDN/Doc_status/JavaScript), [Glossary](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Glossary)
 
 初めて翻訳する人向けにオススメのページとしては、記事として短く、技術的にさほど難しくなく、MDN 固有のマクロも少ないものがオススメです。具体的には、用語集、入門者向けのページ、Guide タグの付いているページなどが良いかもしれません:
 * [MDN - Glossary](https://developer.mozilla.org/docs/Glossary) - [英語原文](https://developer.mozilla.org/en-US/docs/Glossary)
@@ -54,19 +46,13 @@ MDN でのドキュメント翻訳の仕方や支援ツールについてはこ�
 * [MDN - Guide タグの付いている記事](https://developer.mozilla.org/en-US/docs/tag/Guide)
 
 ## Mozilla 公式ブログの翻訳
-Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはコミュニティで共有している [Medium](Medium) や [modest](https://dev.mozilla.jp/) に翻訳掲載しています。
+Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはコミュニティで共有している [Medium](Medium) や [modest](https://dev.mozilla.jp/) に翻訳掲載しています。[Mozilla のメインブログ](https://blog.mozilla.org/) やユーザ向け、業界向けの記事、プロジェクト発表などについては [Medium](Medium) に、[Mozilla Hacks ブログ](https://hacks.mozilla.org/) の記事のように、完全に開発者向けでコードの書き方や高度な技術の説明をする記事については [modest](https://dev.mozilla.jp/) というように分けて掲載しています。
 
-* [Mozilla Japanese Community Medium について](Medium)
+* [Mozilla コミュニティ共有 Medium について](Medium)
 * [modest へのドキュメント翻訳掲載について](https://dev.mozilla.jp/project/translation/)
+* [modest へのHacks ブログ翻訳掲載について](https://dev.mozilla.jp/project/hacksmozillaorg/)
 
-
-## 開発者向けブログの翻訳
-Mozilla 公式の技術系ブログは主に 2 つあります。コードの書き方などをしっかり説明する [Mozilla Hacks ブログ](https://hacks.mozilla.org/) と、プロジェクト概要などあまりコードよりではない解説をする [Mozilla Tech (Medium)](https://medium.com/mozilla-tech) です。いずれも注目度の高い記事が多くありますので (他の人と作業が被るのを避けるため) [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
-
-掲載先としては、Mozilla Tech はエンジニア以外でも読める内容ですので Medium に、Hacks Blog の記事は完全にエンジニア向けですので modest への掲載をオススメしています。
-
-* [Mozilla Tech Medium の翻訳掲載について](Medium)
-* [Hacks ブログの記事の modest への翻訳掲載について](https://dev.mozilla.jp/project/hacksmozillaorg/)
+ブログ記事の翻訳では Wiki と異なり誰か他の人が翻訳を開始していてもそれに気付かないことがあります。翻訳開始から公開まで時間がかかりそうなとき、特に [Mozilla Blog](https://blog.mozilla.org/)、[Mozilla Hacks ブログ](https://hacks.mozilla.org/)、[Mozilla Tech (Medium)](https://medium.com/mozilla-tech) などの注目度が高い記事を翻訳される際には [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
 
 
 ## その他の翻訳
