@@ -8,6 +8,8 @@ Mozilla 公式ブログや Medium などの記事を翻訳される際には、M
 
 ### 公開までのワークフロー
 
+* (翻訳掲載許可を取る)
+  * Mozilla の公式ブログや Mozilla で働いているスタッフのブログ記事、Medium Story については個別に著者に翻訳掲載許可を取っていただく必要はありません。そのほかの記事の翻訳をする場合にはライセンスにご注意ください。
 * 草稿を書き始める
   * トップページで「[Write a story](https://medium.com/new-story)」を、他のページであればユーザのアイコンをクリックしてでるサブニュー「[New story](https://medium.com/new-story)」を選択してください。
 * 草稿を [mozilla-japan Publication](https://medium.com/mozilla-japan) に追加する
@@ -51,6 +53,8 @@ Medium は一般的なブログやソーシャルサービスとは少し異な�
   * [Addons](https://blog.mozilla.org/addons/)
   * [Security](https://blog.mozilla.org/security/)
   * [about:community](https://blog.mozilla.org/community/)
+* Mozilla のリーダーのブログ
+  * [Mitchell Baker のブログ](https://blog.lizardwrangler.com/)
 * Mozilla の Medium Publications
   * [Mozilla Tech](https://medium.com/mozilla-tech)
   * [Mozilla Open Innovation](https://medium.com/mozilla-open-innovation)
