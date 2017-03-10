@@ -1,4 +1,4 @@
-Mozilla 関連の翻訳＆ローカライズコミュニティで使用する Wiki です。
+Mozilla 関連の翻訳＆ローカライズコミュニティ Wiki です。
 
 ## このリポジトリについて
 Mozilla 関連のドキュメント翻訳リクエストとステータス管理や情報共有に使うレポジトリです。翻訳リクエストには [Issues](https://github.com/mozilla-japan/translation/issues) を、メモや情報共有にはこの Wiki を、質問や議論は [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/) や [Google Groups](http://groups.google.com/group/mozilla-translations-ja) をご利用ください。
@@ -10,9 +10,19 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 
 
 ## 翻訳ボランティア
-翻訳にご協力いただける方は、[未完了の Issues リスト](https://github.com/mozilla-japan/translation/issues?state=open) を確認し、翻訳してみようと思うページがあったらその Issue に翻訳開始しますとコメントを残して翻訳作業を始めてください。  
+翻訳にご協力いただける方は、下記のブログ、サポートドキュメント、開発者向けドキュメントの翻訳に関する説明をご覧の上で、訳してみたい記事を自由に翻訳してください。対象に迷うときは [未完了の Issues リスト](https://github.com/mozilla-japan/translation/issues?state=open) を確認し、興味のある Issue に翻訳開始しますとコメントを残して翻訳作業を始めてください。  
 翻訳が完了したらまた Issue に翻訳したテキストを公開している URL を書き込むか、翻訳結果を直接コメント欄に書き込むなどしてください。  
 新しい翻訳リクエスト (Issue) が登録されたときに通知を受けるには、このリポジトリ全体を Watch してください。Watch の有効化と解除 (Unwatch) はログインしてからページ上部のボタンで設定できます。
+
+
+## Mozilla 公式ブログの翻訳
+Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはコミュニティで共有している [Medium](Medium) や [modest](https://dev.mozilla.jp/) に翻訳掲載しています。[Mozilla のメインブログ](https://blog.mozilla.org/) やユーザ向け、業界向けの記事、プロジェクト発表などについては [Medium](Medium) に、[Mozilla Hacks ブログ](https://hacks.mozilla.org/) の記事のように、完全に開発者向けでコードの書き方や高度な技術の説明をする記事については [modest](https://dev.mozilla.jp/) というように分けて掲載しています。
+
+* [Mozilla コミュニティ共有 Medium について](Medium)
+* [modest へのドキュメント翻訳掲載について](https://dev.mozilla.jp/project/translation/)
+* [modest へのHacks ブログ翻訳掲載について](https://dev.mozilla.jp/project/hacksmozillaorg/)
+
+ブログ記事の翻訳では Wiki と異なり誰か他の人が翻訳を開始していてもそれに気付かないことがあります。翻訳開始から公開まで時間がかかりそうなとき、特に [Mozilla Blog](https://blog.mozilla.org/)、[Mozilla Hacks ブログ](https://hacks.mozilla.org/)、[Mozilla Tech (Medium)](https://medium.com/mozilla-tech) などの注目度が高い記事を翻訳される際には [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
 
 
 ## ユーザーサポートドキュメント (SUMO) の翻訳
@@ -44,15 +54,6 @@ MDN でのドキュメント翻訳の仕方や支援ツールについてはこ�
 * [MDN - Web を学ぶ](https://developer.mozilla.org/Learn) - [英語原文](https://developer.mozilla.org/en-US/Learn
 )
 * [MDN - Guide タグの付いている記事](https://developer.mozilla.org/en-US/docs/tag/Guide)
-
-## Mozilla 公式ブログの翻訳
-Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはコミュニティで共有している [Medium](Medium) や [modest](https://dev.mozilla.jp/) に翻訳掲載しています。[Mozilla のメインブログ](https://blog.mozilla.org/) やユーザ向け、業界向けの記事、プロジェクト発表などについては [Medium](Medium) に、[Mozilla Hacks ブログ](https://hacks.mozilla.org/) の記事のように、完全に開発者向けでコードの書き方や高度な技術の説明をする記事については [modest](https://dev.mozilla.jp/) というように分けて掲載しています。
-
-* [Mozilla コミュニティ共有 Medium について](Medium)
-* [modest へのドキュメント翻訳掲載について](https://dev.mozilla.jp/project/translation/)
-* [modest へのHacks ブログ翻訳掲載について](https://dev.mozilla.jp/project/hacksmozillaorg/)
-
-ブログ記事の翻訳では Wiki と異なり誰か他の人が翻訳を開始していてもそれに気付かないことがあります。翻訳開始から公開まで時間がかかりそうなとき、特に [Mozilla Blog](https://blog.mozilla.org/)、[Mozilla Hacks ブログ](https://hacks.mozilla.org/)、[Mozilla Tech (Medium)](https://medium.com/mozilla-tech) などの注目度が高い記事を翻訳される際には [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
 
 
 ## その他の翻訳
