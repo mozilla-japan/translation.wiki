@@ -10,18 +10,20 @@ Mozilla 公式ブログや Medium などの記事を翻訳される際には、M
 
 * (翻訳掲載許可を取る)
   * Mozilla の公式ブログや Mozilla で働いているスタッフのブログ記事、Medium Story については個別に著者に翻訳掲載許可を取っていただく必要はありません。そのほかの記事の翻訳をする場合にはライセンスにご注意ください。
+* (Issues で翻訳開始宣言をする)
+  * 翻訳開始から公開まで時間がかかりそうなとき、特に [Mozilla Blog](https://blog.mozilla.org/)、[Mozilla Hacks ブログ](https://hacks.mozilla.org/)、[Mozilla Tech (Medium)](https://medium.com/mozilla-tech) などの注目度が高い記事を公開間もなく翻訳される際には [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
+  * ブログ記事の翻訳では Wiki と異なり誰か他の人が翻訳を開始していてもそれに気付かないことがあります。翻訳開始から公開まで時間がかかりそうなとき、
 * 草稿を書き始める
-  * トップページで「[Write a story](https://medium.com/new-story)」を、他のページであればユーザのアイコンをクリックしてでるサブニュー「[New story](https://medium.com/new-story)」を選択してください。
-* 草稿を [mozilla-japan Publication](https://medium.com/mozilla-japan) に追加する
-  *「･･･」ボタンのサブメニュー「Add to publication」で mozilla-japan を選択してください ([サポート記事参照](https://help.medium.com/hc/en-us/articles/213904978-Add-to-publication))
-  * 草稿を Publication に追加した時点で、Editor グループのメンバーが閲覧可能になり、草稿のレビューが受けられるようになります。
-* 草稿を仕上げる
-  * 記事を書き上げてください。
-  * 翻訳記事である場合、それが翻訳 (もしくは抄訳、つまり単なる翻訳では無く日本語化に伴って変更も行うことがあるもの) であることと原文記事へのリンクを Story の末尾もしくは冒頭に記載してください。抄訳であることなどの注意事項についての書き方には厳格なルールはありません。既存の記事を参考にしてください。
+  * [mozilla-japan Publication](https://medium.com/mozilla-japan) 配下のページで右上の Mozilla アイコン (ユーザアイコンの右) をクリックしてでるサブニュー「[New story](https://medium.com/mozilla-japan/new-story)」を選択してください。
+  * トップページで「Write a story」をクリックしたりユーザアイコンの「New story」を選択して書き始めた場合には個人の記事として公開するモードで記事 (story) の執筆が開始されます。その場合は「･･･」ボタンのサブメニュー「Add to publication」で mozilla-japan を選択して [mozilla-japan Publication](https://medium.com/mozilla-japan) に追加してください ([サポート記事参照](https://help.medium.com/hc/en-us/articles/213904978-Add-to-publication))
+  * この時点で、Editor グループのメンバーが閲覧可能になり、随時他のエディター達から草稿のレビューが受けられるようになります。
+* 草稿を書き上げる
+  * 翻訳記事である場合、それが翻訳 (もしくは抄訳、つまり単なる翻訳では無く日本語化に伴って変更も行うことがあるもの) であることと原文記事へのリンクを Story の末尾もしくは冒頭に記載してください。翻訳や抄訳であることの明記は必須ですが、その書き方には厳格なルールはありません。既存の記事を参考にしてください。
 * エディターのレビューを受ける
   * 原則として誰か他のエディターからのレビューを受けてから公開 (publish) してください。
   * レビューのやり取りには Private Comment 機能を使用します。レビューをする側は該当する部分を範囲選択し、ポップアップされるメニューで一番右の Private Comment 機能から修正の提案などをしてください。自明な Typo の修正などはコメントせずに行うことがあります。
   * レビューを受ける側は自分の記事にコメントが書き込まれたら通知が届きますので、必要に応じて記事の修正やコメントへの返信をしてください。
+  * [Issues](https://github.com/mozilla-japan/translation/issues) に翻訳開始宣言をしている場合はそちらに草稿ができた旨を書いてください。
 * カスタム URL を設定する
   * 記事の公開 URL はデフォルトでは記事のタイトルになっています。日本語タイトルですと日本語 URL (% URL エンコードされたもの) になってしまうため、「･･･」ボタンのサブメニュー「Customize link」でトピックにあったものを設定することをオススメします (必須ではありません)。
   * 原文の URL と同じものを設定するとか、短めの URL にしたいときは <date>-<topic> 程度のものにしておくと良いかと思います。
