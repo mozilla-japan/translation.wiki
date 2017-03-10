@@ -58,6 +58,9 @@ Medium は一般的なブログやソーシャルサービスとは少し異な�
   * [about:community](https://blog.mozilla.org/community/)
 * Mozilla のリーダーのブログ
   * [Mitchell Baker のブログ](https://blog.lizardwrangler.com/)
+  * [Mark Mayo の Medium](https://medium.com/@mmayo)
+  * [David Bryant の Medium](https://medium.com/@david_bryant)
+  * [Nick Nguyen の Medium](https://medium.com/@osunick)
 * Mozilla の Medium Publications
   * [Mozilla Tech](https://medium.com/mozilla-tech)
   * [Mozilla Open Innovation](https://medium.com/mozilla-open-innovation)
