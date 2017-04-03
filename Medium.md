@@ -45,7 +45,7 @@ Medium は一般的なブログやソーシャルサービスとは少し異な�
 * 記事のことを Story と呼び、個人もしくはグループで Story を公開するシステムです。複数のメンバー (Editor と Writer) で特定のトピックに関して一緒に記事を公開するものを Publication と呼びます。URL が medium.com/@username のように @ 始まる記事は個人での公開、medium.com/mozilla-japan のように @ で始まらないものは Publication で、どちらの単位でも購読 (follow) できます。
 * [mozilla-japan Publication](https://medium.com/mozilla-japan) 配下のページで Mozilla アイコンのサブニュー「[New story](https://medium.com/mozilla-japan/new-story)」から執筆開始した場合以外、個人アカウントの Story として執筆開始されることに注意してください。
 * Medium の Story は草稿段階でも Story の ID にあたるランダム文字列部分を知っている人は誰でもアクセス可能な状態になっています。Share ボタンをクリックして表示される [Draft URL](https://help.medium.com/hc/en-us/articles/215564177-Share-a-draft) (のランダム文字列部分) が分かると公開 (Publish) する前であっても誰でもアクセス可能になるのでご注意ください。
-  * カスタム URL 設定などに関わらず、Publications の後に Story の ID だけでアクセス可能です https://medium.com/mozilla-japan/\<StoryID\>
+  * カスタム URL 設定などに関わらず、Publications の後に Story の ID だけでアクセス可能です https://medium.com/mozilla-japan/<StoryID>
 * **一度公開 (Publish) した記事は草稿 (Draft) に戻すことができません**。誤りがある場合などは訂正するか、最悪記事を一旦削除するしかありませんのでご注意ください。
 
 
