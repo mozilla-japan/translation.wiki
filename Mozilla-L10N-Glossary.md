@@ -134,6 +134,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: 連絡先サイドバー
 * content panel
   * OK: 内容パネル
+* content script
+  * OK: コンテンツスクリプト
+  * NG: コンテントスクリプト
+  * cf: 「スポーツ」と同様に考える
 * context menu
   * OK: コンテキストメニュー
   * NG: コンテクストメニュー
