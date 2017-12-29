@@ -502,8 +502,8 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * private browsing
   * OK: プライベートブラウジング
 * Private Browsing with Tracking Protection
-  * OK: トラッキング保護つきプライベートブラウジング
-  * note: 機能名称としてではなく説明的に書く場合は「トラッキング保護機能を含むプライベートブラウジング機能」などで良い
+  * OK: トラッキング防止つきプライベートブラウジング
+  * note: 機能名称としてではなく説明的に書く場合は「トラッキング防止機能を含むプライベートブラウジング機能」などで良い
   * cf.: Tracking Protection
 * profile
   * OK: プロファイル
@@ -654,7 +654,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 追跡
   * note: 「トラッキング保護」などの機能名があるしある種の用語的にカタカナで「トラッキング」と表記することが多いですが、説明分中ではなるべく日本語を交えて誰でも理解しやすく訳しましょう。
 * tracking protection
-  * OK: トラッキング保護
+  * OK: トラッキング防止
   * cf.: Private Browsing with Tracking Protection
 * training data (Thunderbird)
   * OK: 判別基準データ
