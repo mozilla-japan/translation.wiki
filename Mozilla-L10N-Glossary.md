@@ -538,9 +538,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 受信者
   * cf.: to, sender
 * refresh (the browser, or page)
-  * OK: 更新 (または再読み込み) [Edgeでは「最新の情報に更新」、Chrome, Firefoxでは「再読み込み」と訳されているため]
+  * OK: 更新 (または再読み込み)
   * NG: リフレッシュ
   * NG: リロード
+  * note: Edgeでは「最新の情報に更新」、Chrome, Firefoxでは「再読み込み」と訳されている
 * regression test
   * OK: 退行テスト
   * NG: 回帰テスト
