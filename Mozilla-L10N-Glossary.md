@@ -281,6 +281,9 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 予定ブレークポイント
   * cf.: breakpoint, hard breakpoint
   * note: 読み込み前 (解放後) のファイルや実行コードのない行に設定されたもの。
+* GitHub
+  * OK: GitHub
+  * NG: Github
 * global
   * OK: global
   * OK: グローバル
@@ -534,10 +537,17 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * recipient (Thunderbird)
   * OK: 受信者
   * cf.: to, sender
+* refresh (the browser, or page)
+  * OK: 更新 (または再読み込み) [Edgeでは「最新の情報に更新」、Chrome, Firefoxでは「再読み込み」と訳されているため]
+  * NG: リフレッシュ
+  * NG: リロード
 * regression test
   * OK: 退行テスト
   * NG: 回帰テスト
   * NG: リグレッションテスト
+* render
+  * OK: レンダリング
+  * NG: レンダー
 * repository
   * OK: リポジトリ
   * NG: レポジトリ
