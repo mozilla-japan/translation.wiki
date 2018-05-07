@@ -1,7 +1,7 @@
 Mozilla 関連の翻訳＆ローカライズコミュニティ Wiki です。
 
 ## このリポジトリについて
-Mozilla 関連のドキュメント翻訳リクエストとステータス管理や情報共有に使うレポジトリです。翻訳リクエストには [Issues](https://github.com/mozilla-japan/translation/issues) を、メモや情報共有にはこの Wiki を、質問や議論は [Mozilla Japan コミュニティ Slack](https://join.slack.com/t/mozillajp/shared_invite/MjI2NDMwODUwNzY5LTE1MDI4MjEyMjktYjE2MThlMmM4OA) の #translation チャンネルや [Google Groups](http://groups.google.com/group/mozilla-translations-ja) あるいは最近あまり使われていませんが [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/) をご利用ください。
+Mozilla 関連のドキュメント翻訳リクエストとステータス管理や情報共有に使うレポジトリです。翻訳リクエストには [Issues](https://github.com/mozilla-japan/translation/issues) を、メモや情報共有にはこの Wiki を、質問や議論は [Mozilla Japan コミュニティ Slack (https://bit.ly/mozilla-jp-slack)](https://join.slack.com/t/mozillajp/shared_invite/MjI2NDMwODUwNzY5LTE1MDI4MjEyMjktYjE2MThlMmM4OA) の #translation チャンネルや [Google Groups](http://groups.google.com/group/mozilla-translations-ja) あるいは最近あまり使われていませんが [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/) をご利用ください。
 
 
 ## 翻訳のリクエスト
