@@ -1,11 +1,11 @@
 Mozilla 関連の翻訳＆ローカライズコミュニティ Wiki です。
 
 ## このリポジトリについて
-Mozilla 関連のドキュメント翻訳リクエストとステータス管理や情報共有に使うレポジトリです。翻訳リクエストには [Issues](https://github.com/mozilla-japan/translation/issues) を、メモや情報共有にはこの Wiki を、質問や議論は [Mozilla Japan コミュニティ Slack (https://bit.ly/mozilla-jp-slack)](https://join.slack.com/t/mozillajp/shared_invite/MjI2NDMwODUwNzY5LTE1MDI4MjEyMjktYjE2MThlMmM4OA) の #translation チャンネルや [Google Groups](http://groups.google.com/group/mozilla-translations-ja) あるいは最近あまり使われていませんが [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/) をご利用ください。
+Mozilla の翻訳コミュニティのレポジトリです。翻訳リクエストには [Issues](https://github.com/mozilla-japan/translation/issues) を、メモや情報共有にはこの Wiki を、質問や議論は [Mozilla Japan コミュニティ Slack (https://bit.ly/mozilla-jp-slack)](https://join.slack.com/t/mozillajp/shared_invite/MjI2NDMwODUwNzY5LTE1MDI4MjEyMjktYjE2MThlMmM4OA) の #translation チャンネルや [Google Groups](http://groups.google.com/group/mozilla-translations-ja) をご利用ください。
 
 
 ## 翻訳のリクエスト
-Mozilla や Web 技術関連で翻訳して欲しいドキュメントのある方は [Issues に新規登録](https://github.com/mozilla-japan/translation/issues/new) してください。
+Mozilla や Web 技術関連で翻訳が欲しいドキュメントのある方は [Issues に新規登録](https://github.com/mozilla-japan/translation/issues/new) してください。
 Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment には対象ページの URL など訳者にお願いしたいことを自由に書いてください。
 
 
@@ -64,7 +64,10 @@ Firefox など製品本体のローカライズや Bugzilla のバグ、mozilla.
 ## サイト自体の UI 日本語化 (ローカライズ)
 SUMO や MDN などのサイトの UI ローカライズは Pontoon というオンラインサービス上で行えるようになってます:
 * [Pontoon でローカライズする](https://developer.mozilla.org/ja/docs/Mozilla/Localization/Localizing_with_Pontoon)
+  * [SUMO サイトのローカライズ](https://pontoon.mozilla.org/ja/sumo/)
+  * [MDN サイトのローカライズ](https://pontoon.mozilla.org/ja/mdn/)
 
+アカウントを作成してログインすれば誰でもサイトの日本語化に提案 (suggest) でき、各言語の編集権限を持つスタッフがその提案をレビューして実際のサイトに反映される流れです。
 
 ## Translator / Localizer チーム
 GitHub の Issues では important など Labels の設定や他の人のコメントの編集などを行うには権限が必要です。翻訳にご協力いただける方は Translator チームに加えて編集権限 (リポジトリの Push 権限、Wiki や Issues の編集権限) を付与しますので、[dynamis](http://dynamis.jp/) などにコンタクトしてください。
