@@ -70,9 +70,10 @@ GithubまたはPersonaで、アカウント取得できます。
 ## 作業上のヒント
 
 ### リンク修正
-もしも、ページ内のリンクが「 https://developer.mozilla.org/en-US/Firefox_OS 」となっていたら、「en-US/」の部分を削除します。
+もしも、ページ内のリンクが「 https://developer.mozilla.org/en-US/Firefox_OS 」となっていたら、「en-US/」の部分を「ja/」に置換します。
 
-このようにすると、読者が選択している言語のページに自動的に飛ぶようになります。
+このようにすると、日本語のページに飛ぶようになります（日本語ページがまだない場合は翻訳のお誘いが表示されます）。
+※以前あった「en-US/」を削除する場合との違いについては、[こちらを参照](/mozilla-japan/translation/issues/299#issuecomment-410502289)してください。
 
 ### 作業履歴
 
