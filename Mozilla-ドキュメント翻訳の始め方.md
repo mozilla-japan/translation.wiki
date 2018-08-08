@@ -11,8 +11,8 @@ MDN翻訳ミートアップでは、Firefox OSなどの開発者向けドキュ�
 
 各ドキュメントは、英語ページは「en-US」、日本語ページは「ja」の階層に配置します。
 
-    原文: https://developer.mozilla.org/**en-US**/Firefox_OS
-    日本語: https://developer.mozilla.org/**ja**/Firefox_OS
+    原文: https://developer.mozilla.org/en-US/Firefox_OS
+    日本語: https://developer.mozilla.org/ja/Firefox_OS
 
 各ページのLANGUAGE(原語)アイコン(右上)でも、翻訳済みの言語が確認できます。
 
@@ -52,7 +52,7 @@ GithubまたはPersonaで、アカウント取得できます。
 2. TITLE：まずタイトルを日本語にする
 3. URL スラグ：原文のまま
 
-### Step4.実際に翻訳する
+### Step4. 実際に翻訳する
 
 左側に原文が表示されるので、右側に翻訳した内容を入力します。
 
