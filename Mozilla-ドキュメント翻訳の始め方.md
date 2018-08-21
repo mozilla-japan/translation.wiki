@@ -1,15 +1,15 @@
-# Mozilla ドキュメント翻訳の始め方
-これは、Web プロジェクトの開発ドキュメントを翻訳する作業ステップを簡単にまとめたものです。2015-03-25に行われた[MDN 翻訳ミートアップ](http://fxos.org/reports/mdn-%e7%bf%bb%e8%a8%b3%e3%83%9f%e3%83%bc%e3%83%88%e3%82%a2%e3%83%83%e3%83%97/)で、marさんが解説してくれた内容を元に、catchが整理しました。
+# MDN Web Docs ドキュメント翻訳の始め方
+これは、Google, Microsoft, Mozilal が共同で Web 開発者向けのドキュメントサイトとして維持している MDN Web Docs プロジェクトの開発ドキュメントを翻訳する作業ステップを簡単にまとめたものです。2015-03-25に行われた[MDN 翻訳ミートアップ](http://fxos.org/reports/mdn-%e7%bf%bb%e8%a8%b3%e3%83%9f%e3%83%bc%e3%83%88%e3%82%a2%e3%83%83%e3%83%97/)で、marさんが解説してくれた内容を元に、catch が整理しました。
 
 ## 翻訳対象
-MDN 翻訳ミートアップでは、Web 開発者向けドキュメントである MDN Developer Networkの日本語訳を作成しています。
+MDN 翻訳ミートアップでは、Web 開発者向けドキュメントである MDN Web Docs の日本語訳を作成しています。
 
 * [MDN Web Docs(日本語)](https://developer.mozilla.org/ja/)
 * [MDN Web Docs (英語)](https://developer.mozilla.org/en-US/)
 
 ### 原文ページと翻訳ページのURL対応
 
-各ドキュメントは、英語ページは「en-US」、日本語ページは「ja」の階層に配置します。
+各ドキュメントは、英語ページは `en-US`、日本語ページは `ja` の階層に配置します。
 
     原文: https://developer.mozilla.org/en-US/Firefox_OS
     日本語: https://developer.mozilla.org/ja/Firefox_OS
@@ -30,20 +30,20 @@ MDN 翻訳ミートアップでは、Web 開発者向けドキュメントであ
 
 ## 作業ステップ
 
-MDNは、一種のWikiになっています。
+MDN Web Docs は、一種の Wiki になっています。
 翻訳するには、Webブラウザでログインして、原文(英語)ページから翻訳(日本語)ページを作って、訳していきます。
 
-### Step1. MDNのアカウントをとってログインする
+### Step1. MDN のアカウントをとってログインする
 
 GithubまたはPersonaで、アカウント取得できます。
 
-右上の「Sign In」からログインします。
+右上の `Sign In` からログインします。
 
 ### Step2. 翻訳するページを選ぶ
 
 上記の「原文ページと翻訳ページのURL対応」や「翻訳リクエストとステータス」を参考に、作業するページを選びます。自分が得意／知識を持つジャンルや、興味を持つページから始めるのがオススメです。最初から長いページを選ぶと挫折してしまう場合もあるので、ペース配分に注意しましょう。
 
-まだ日本語ページがない場合、LANGUAGEアイコンのメニューから「Add a Translation」を選択すると言語選択画面が表示されます。
+まだ日本語ページがない場合、LANGUAGE アイコンのメニューから `Add a Translation` を選択すると言語選択画面が表示されます。
 
 ### Step3. ページの編集
 
@@ -55,10 +55,10 @@ GithubまたはPersonaで、アカウント取得できます。
 
 左側に原文が表示されるので、右側に翻訳した内容を入力します。
 
-このとき「ソース」ボタンで、直接HTMLタグを修正できます。
+このとき「ソース」ボタンで、直接 HTML タグを修正できます。
 リッチテキストエディタが、けっこう大変。
 
-基本的にHTMLで記述されています。[MDN専用テンプレート](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)（{・・・}）もあるので、そこはいじらないよう注意するといいでしょう。HTMLタグの中のID属性も、修正しない。
+基本的に HTML で記述されています。[MDN 専用テンプレート](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)（{・・・}）もあるので、そこはいじらないよう注意するといいでしょう。HTML タグの中の ID 属性も、修正しない。
 
 とはいえ、英語文を日本語にするのが大事。細かなタグや属性は、レビューで直してもらえる(こともある)。
 
@@ -69,10 +69,10 @@ GithubまたはPersonaで、アカウント取得できます。
 ## 作業上のヒント
 
 ### リンク修正
-もしも、ページ内のリンクが「 https://developer.mozilla.org/en-US/Firefox_OS 」となっていたら、「en-US/」の部分を「ja/」に置換します。
+もしも、ページ内のリンクが `https://developer.mozilla.org/en-US/Firefox_OS` となっていたら、`en-US/` の部分を `ja/` に置換します。
 
 このようにすると、日本語のページに飛ぶようになります（日本語ページがまだない場合は翻訳のお誘いが表示されます）。
-※以前あった「en-US/」を削除する場合との違いについては、[こちらを参照](/mozilla-japan/translation/issues/299#issuecomment-410502289)してください。
+※以前あった `en-US/` を削除する場合との違いについては、[こちらを参照](/mozilla-japan/translation/issues/299#issuecomment-410502289)してください。
 
 ### 作業履歴
 
