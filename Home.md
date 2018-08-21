@@ -35,7 +35,7 @@ SUMO のドキュメント翻訳状況は次のページで確認できます:
 
 ## 開発者向けドキュメント (MDN) の翻訳
 MDN でのドキュメント翻訳の仕方や支援ツールについてはこちらをご覧下さい:
-* [**Firefox OS コミュニティ - Mozillaドキュメント翻訳の始め方**](http://fxos.org/hacks/mdn_doc_fest/)
+* [**Mozillaドキュメント翻訳の始め方**](https://github.com/mozilla-japan/translation/wiki/Mozilla-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E7%BF%BB%E8%A8%B3%E3%81%AE%E5%A7%8B%E3%82%81%E6%96%B9)
 * [MDN - MDN でのローカライズ](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize)
   * [MDN - MDN ページの翻訳](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages)
   * [MDN - How-To ガイド](https://developer.mozilla.org/ja/docs/MDN/Contribute/Howto)
