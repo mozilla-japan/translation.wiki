@@ -1,11 +1,11 @@
 # Mozilla ドキュメント翻訳の始め方
-これは、Mozillaプロジェクトの開発ドキュメントを翻訳する作業ステップを簡単にまとめたものです。2015-03-25に行われた[MDN 翻訳ミートアップ](http://fxos.org/reports/mdn-%e7%bf%bb%e8%a8%b3%e3%83%9f%e3%83%bc%e3%83%88%e3%82%a2%e3%83%83%e3%83%97/)で、marさんが解説してくれた内容を元に、catchが整理しました。
+これは、Web プロジェクトの開発ドキュメントを翻訳する作業ステップを簡単にまとめたものです。2015-03-25に行われた[MDN 翻訳ミートアップ](http://fxos.org/reports/mdn-%e7%bf%bb%e8%a8%b3%e3%83%9f%e3%83%bc%e3%83%88%e3%82%a2%e3%83%83%e3%83%97/)で、marさんが解説してくれた内容を元に、catchが整理しました。
 
 ## 翻訳対象
-MDN翻訳ミートアップでは、Firefox OSなどの開発者向けドキュメントであるMozilla Developer Networkの日本語訳を作成しています。
+MDN 翻訳ミートアップでは、Web 開発者向けドキュメントである MDN Developer Networkの日本語訳を作成しています。
 
-* [Mozilla Developer Network(日本語)](https://developer.mozilla.org/ja/)
-* [Mozilla Developer Network(英語)](https://developer.mozilla.org/en-US/)
+* [MDN Web Docs(日本語)](https://developer.mozilla.org/ja/)
+* [MDN Web Docs (英語)](https://developer.mozilla.org/en-US/)
 
 ### 原文ページと翻訳ページのURL対応
 
@@ -24,7 +24,6 @@ MDN翻訳ミートアップでは、Firefox OSなどの開発者向けドキュ�
 * [GitHub mozilla-japan/translation 翻訳Wiki](https://github.com/mozilla-japan/translation/wiki)
 * [GitHub mozilla-japan/translation 翻訳リスト](https://github.com/mozilla-japan/translation/issues)
 * [API documentation status overview – The MDN project](https://developer.mozilla.org/docs/MDN/Doc_status/API)
-* [Firefox OS documentation status – The MDN project](https://developer.mozilla.org/docs/MDN/Doc_status/Firefox_OS)
 * [翻訳の進捗状況(Overview – The MDN project)](https://developer.mozilla.org/docs/MDN/Doc_status/Overview)
 * [タグ「editorial」の付いた要レビュー記事](https://developer.mozilla.org/ja/docs/needs-review/editorial)
 * [最近の変更リビジョン | Mozilla サポート](https://support.mozilla.org/ja/kb/revisions?locale=ja&users=&start=&end=)
@@ -116,8 +115,6 @@ Reviewフラグは、次のようになっています。
 
 一度にページの全部を翻訳しなくてもいい。タイトルと見出しだけとか、テキストを段落ごとに置き換えていくのでもいい。
 
-Firefox OSまわりだと、英語のドキュメントもドンドン更新されていくので、それに追従するのも重要。
-
 ## 関連情報
 ### 作業用コミュニティ
 
@@ -127,7 +124,6 @@ Firefox OSまわりだと、英語のドキュメントもドンドン更新さ�
 
 ### 資料集
 
-* [Firefox OS 用語集](https://github.com/mozilla-japan/translation/wiki/Firefox-OS-Glossary)
 * [Mozilla用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
 * [Glossary – The MDN project](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Glossary)
 * [MDNやFirefox OSのドキュメントをみんなで翻訳！ Advent Calendar 2014 – Adventar](http://www.adventar.org/calendars/551)
@@ -139,4 +135,3 @@ Firefox OSまわりだと、英語のドキュメントもドンドン更新さ�
 * [Firefox OSヘルプ翻訳のすすめ | Time to live forever](http://unsolublesugar.com/20141203/202157/)
 * [Mozilla サポート（SUpport.MOzilla.org,でSUMOと呼ぶらしい）](https://support.mozilla.org/ja/)
 * [MDN 用カスタムテンプレート集](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
-
