@@ -115,23 +115,38 @@ Reviewフラグは、次のようになっています。
 
 一度にページの全部を翻訳しなくてもいい。タイトルと見出しだけとか、テキストを段落ごとに置き換えていくのでもいい。
 
+## FAQ
+
+## MDN のバグもしくは制限
+### ライブサンプル機能を使ったサンプルコードでは id 属性値がテキストコンテンツで置き換えられてしまう
+ライブサンプル (EmbedLiveSample) を使う場合、要素の中のテキストコンテンツと EmbedLiveSample ライブサンプルの引数が一致する必要があります。また、id 属性には何を付けていても保存時にテキストコンテンツの値で上書きされてしまいます。
+
+```
+<h2 id="例">例</h2>
+{{EmbedLiveSample("例")}}
+```
+
+詳しくはこちらの記事をご覧下さい: https://qiita.com/sutara79/items/940948f9ba786cecd985#%E4%B8%8D%E5%85%B7%E5%90%88
+
+
 ## 関連情報
 ### 作業用コミュニティ
 
 * [Mozilla 翻訳グループ – Google グループ](https://groups.google.com/forum/#!forum/mozilla-translations-ja)
-* [Mozilla翻訳フォーラム](http://forums.firehacks.org/trans/)
-* [Twitter Mozilla翻訳ハッシュタグ](https://twitter.com/hashtag/MozDocFest)
+* [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/)
+* [Twitter Mozilla 翻訳ハッシュタグ](https://twitter.com/hashtag/MozDocFest)
 
 ### 資料集
 
 * [Mozilla用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
 * [Glossary – The MDN project](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Glossary)
 * [MDNやFirefox OSのドキュメントをみんなで翻訳！ Advent Calendar 2014 – Adventar](http://www.adventar.org/calendars/551)
+* [MDNの翻訳に参加する方法 - by @sutara79](https://qiita.com/sutara79/items/940948f9ba786cecd985)
 
 ### MDNのドキュメント作成/翻訳資料
 
 * [MDNを始める – The MDN project](https://developer.mozilla.org/docs/MDN/Getting_started)
 * [MDNページの翻訳 – The MDN project](https://developer.mozilla.org/docs/MDN/Contribute/Localize/Translating_pages)
-* [Firefox OSヘルプ翻訳のすすめ | Time to live forever](http://unsolublesugar.com/20141203/202157/)
+* [Firefox OS ヘルプ翻訳のすすめ | Time to live forever](http://unsolublesugar.com/20141203/202157/)
 * [Mozilla サポート（SUpport.MOzilla.org,でSUMOと呼ぶらしい）](https://support.mozilla.org/ja/)
 * [MDN 用カスタムテンプレート集](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
