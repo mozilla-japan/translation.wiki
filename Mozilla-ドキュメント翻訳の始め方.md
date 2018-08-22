@@ -121,9 +121,16 @@ Reviewフラグは、次のようになっています。
 ### ライブサンプル機能を使ったサンプルコードでは id 属性値がテキストコンテンツで置き換えられてしまう
 ライブサンプル (EmbedLiveSample) を使う場合、要素の中のテキストコンテンツと EmbedLiveSample ライブサンプルの引数が一致する必要があります。また、id 属性には何を付けていても保存時にテキストコンテンツの値で上書きされてしまいます。
 
-```
-<h2 id="例">例</h2>
-{{EmbedLiveSample("例")}}
+これは、name 属性をつけることで防げます。
+
+```html
+<!-- 原文 -->
+<h2 id="Examples">Examples</h2> <!-- ライブサンプルに使われる見出し -->
+{{EmbedLiveSample("Examples")}}
+
+<!-- 日本語訳 -->
+<h2 id="Examples" name="Examples">例</h2> <!-- 必ず name 属性を追加する -->
+{{EmbedLiveSample("Examples")}}
 ```
 
 詳しくはこちらの記事をご覧下さい: https://qiita.com/sutara79/items/940948f9ba786cecd985#%E4%B8%8D%E5%85%B7%E5%90%88
