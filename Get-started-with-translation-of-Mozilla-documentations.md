@@ -156,4 +156,4 @@ Reviewフラグは、次のようになっています。
 * [MDNページの翻訳 – The MDN project](https://developer.mozilla.org/docs/MDN/Contribute/Localize/Translating_pages)
 * [Firefox OS ヘルプ翻訳のすすめ | Time to live forever](http://unsolublesugar.com/20141203/202157/)
 * [Mozilla サポート（SUpport.MOzilla.org,でSUMOと呼ぶらしい）](https://support.mozilla.org/ja/)
-* [MDN 用カスタムテンプレート集](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
+* [MDN 用カスタムテンプレート集](https://developer.mozilla.org/ja/docs/MDN/Contribute/Structures/Macros/Commonly-used_macros)
