@@ -1,8 +1,8 @@
 # MDN Web Docs ドキュメント翻訳の始め方
-これは、Google, Microsoft, Mozilal が共同で Web 開発者向けのドキュメントサイトとして維持している MDN Web Docs プロジェクトの開発ドキュメントを翻訳する作業ステップを簡単にまとめたものです。2015-03-25に行われた[MDN 翻訳ミートアップ](http://fxos.org/reports/mdn-%e7%bf%bb%e8%a8%b3%e3%83%9f%e3%83%bc%e3%83%88%e3%82%a2%e3%83%83%e3%83%97/)で、marさんが解説してくれた内容を元に、catch が整理しました。
+これは、Google, Microsoft, Mozilla が共同で Web 開発者向けのドキュメントサイトとして維持している MDN Web Docs プロジェクトの開発ドキュメントを翻訳する作業ステップを簡単にまとめたものです。このページのオリジナルは、2015-03-25に行われた[MDN 翻訳ミートアップ](http://fxos.org/reports/mdn-%e7%bf%bb%e8%a8%b3%e3%83%9f%e3%83%bc%e3%83%88%e3%82%a2%e3%83%83%e3%83%97/)で、marさんが解説してくれた内容を元に、catchさんが整理したものです（[元ページ](http://fxos.org/hacks/mdn_doc_fest/)）。MDN の現状に合わせて、適宜更新を加えています。
 
 ## 翻訳対象
-MDN 翻訳ミートアップでは、Web 開発者向けドキュメントである MDN Web Docs の日本語訳を作成しています。
+MDN 日本語版では、Web 開発者向けドキュメントである MDN Web Docs の日本語訳を作成しています。
 
 * [MDN Web Docs(日本語)](https://developer.mozilla.org/ja/)
 * [MDN Web Docs (英語)](https://developer.mozilla.org/en-US/)
@@ -35,7 +35,7 @@ MDN Web Docs は、一種の Wiki になっています。
 
 ### Step1. MDN のアカウントをとってログインする
 
-GithubまたはPersonaで、アカウント取得できます。
+GitHub のアカウントが必要ですので、持ってない方は取得してください。
 
 右上の `Sign In` からログインします。
 
@@ -58,7 +58,7 @@ GithubまたはPersonaで、アカウント取得できます。
 このとき「ソース」ボタンで、直接 HTML タグを修正できます。
 リッチテキストエディタが、けっこう大変。
 
-基本的に HTML で記述されています。[MDN 専用テンプレート](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)（{・・・}）もあるので、そこはいじらないよう注意するといいでしょう。HTML タグの中の ID 属性も、修正しない。
+基本的に HTML で記述されています。[MDN 専用テンプレート](https://developer.mozilla.org/ja/docs/MDN/Contribute/Structures/Macros/Commonly-used_macros)（{・・・}）もあるので、そこはいじらないよう注意するといいでしょう。HTML タグの中の ID 属性も、修正しない。
 
 とはいえ、英語文を日本語にするのが大事。細かなタグや属性は、レビューで直してもらえる(こともある)。
 
