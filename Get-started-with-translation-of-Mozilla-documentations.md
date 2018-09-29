@@ -5,16 +5,17 @@
 MDN 日本語版では、Web 開発者向けドキュメントである MDN Web Docs の日本語訳を作成しています。
 
 * [MDN Web Docs(日本語)](https://developer.mozilla.org/ja/)
-* [MDN Web Docs (英語)](https://developer.mozilla.org/en-US/)
+* [MDN Web Docs (英語) ](https://developer.mozilla.org/en-US/)
 
 ### 原文ページと翻訳ページのURL対応
 
 各ドキュメントは、英語ページは `en-US`、日本語ページは `ja` の階層に配置します。
 
-    原文: https://developer.mozilla.org/en-US/Firefox_OS
-    日本語: https://developer.mozilla.org/ja/Firefox_OS
+    (例)
+    原文　: https://developer.mozilla.org/en-US/Firefox
+    日本語: https://developer.mozilla.org/ja/Firefox
 
-各ページのLANGUAGE(原語)アイコン(右上)でも、翻訳済みの言語が確認できます。
+各ページのLANGUAGE(言語)アイコン(右上)でも、翻訳済みの言語が確認できます。
 
 ### 翻訳リクエストとステータス
 
@@ -55,7 +56,7 @@ GitHub のアカウントが必要ですので、持ってない方は取得し�
 
 左側に原文が表示されるので、右側に翻訳した内容を入力します。
 
-このとき「ソース」ボタンで、直接 HTML タグを修正できます。
+このとき「ソース」ボタンで、直接 HTML タグを修正できるモードに切り替わります。
 リッチテキストエディタが、けっこう大変。
 
 基本的に HTML で記述されています。[MDN 専用テンプレート](https://developer.mozilla.org/ja/docs/MDN/Contribute/Structures/Macros/Commonly-used_macros)（{・・・}）もあるので、そこはいじらないよう注意するといいでしょう。HTML タグの中の ID 属性も、修正しない。
@@ -69,7 +70,7 @@ GitHub のアカウントが必要ですので、持ってない方は取得し�
 ## 作業上のヒント
 
 ### リンク修正
-もしも、ページ内のリンクが `https://developer.mozilla.org/en-US/Firefox_OS` となっていたら、`en-US/` の部分を `ja/` に置換します。
+例えば、ページ内のリンクが `https://developer.mozilla.org/en-US/Firefox` となっていたら、`en-US/` の部分を `ja/` に置換します。
 
 このようにすると、日本語のページに飛ぶようになります（日本語ページがまだない場合は翻訳のお誘いが表示されます）。
 ※以前あった `en-US/` を削除する場合との違いについては、[こちらを参照](/mozilla-japan/translation/issues/299#issuecomment-410502289)してください。
@@ -100,12 +101,12 @@ MDNは、編集を保存すると、すぐに編集結果が公開されます�
 ### 編集状態のフラグ
 以下のフラグで、読者にページの状態を伝えることができます。
 
-* Locallizationフラグ：作業中
+* Localizationフラグ：作業中
 
 Reviewフラグは、次のようになっています。
 
-* [Technical = 技術的な内容をレビュー中](https://developer.mozilla.org/docs/MDN/Contribute/Howto/Do_a_technical_review)
-* [Editional = 文章が整っているかレビュー中](https://developer.mozilla.org/docs/MDN/Contribute/Howto/Do_an_editorial_review)
+* [Technical = 技術的な内容のレビューを求めています](https://developer.mozilla.org/docs/MDN/Contribute/Howto/Do_a_technical_review)
+* [Editional = 文章が整っているかのレビューを求めています](https://developer.mozilla.org/docs/MDN/Contribute/Howto/Do_an_editorial_review)
 
 始める前に、とりあえず保存すると、他の人が編集できないようにロックされる。
 
