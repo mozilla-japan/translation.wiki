@@ -16,7 +16,7 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 
 
 ## 開発者向けドキュメント (MDN) の翻訳
-MDN でのドキュメント翻訳の仕方や支援ツールについてはこちらをご覧下さい:
+MDN でのドキュメント翻訳の仕方や支援ツールについてはこちらをご覧ください:
 * [**Mozillaドキュメント翻訳の始め方**](https://github.com/mozilla-japan/translation/wiki/Get-started-with-translation-of-Mozilla-documentations)
 * [MDN - MDN でのローカライズ](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize)
   * [MDN - MDN ページの翻訳](https://developer.mozilla.org/ja/docs/MDN/Contribute/Localize/Translating_pages)
@@ -39,7 +39,7 @@ MDN でのドキュメント翻訳の仕方や支援ツールについてはこ�
 
 
 ## ユーザーサポートドキュメント (SUMO) の翻訳
-ユーザーサポートドキュメントサイト Mozilla Support (SUMO) での翻訳の仕方についてはこちらをご覧下さい:
+ユーザーサポートドキュメントサイト Mozilla Support (SUMO) での翻訳の仕方についてはこちらをご覧ください:
 * [Mozilla サポートのローカライズ](https://support.mozilla.org/ja/kb/localize-mozilla-support)
 
 また、SUMO の翻訳で気をつけるべき点についてはこちらをご覧ください。
