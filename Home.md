@@ -42,6 +42,9 @@ MDN でのドキュメント翻訳の仕方や支援ツールについてはこ�
 ユーザーサポートドキュメントサイト Mozilla Support (SUMO) での翻訳の仕方についてはこちらをご覧下さい:
 * [Mozilla サポートのローカライズ](https://support.mozilla.org/ja/kb/localize-mozilla-support)
 
+また、SUMO の翻訳で気をつけるべき点についてはこちらをご覧ください。
+* [Mozilla サポートのローカライズ](https://support.mozilla.org/ja/kb/localize-mozilla-support)
+
 SUMO のドキュメント翻訳状況は次のページで確認できます:
 * [SUMO - L10N ダッシュボード](https://support.mozilla.org/ja/localization)
 
