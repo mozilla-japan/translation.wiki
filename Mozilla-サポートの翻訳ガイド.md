@@ -7,7 +7,7 @@
 記事にテンプレートを含めるやり方は [テンプレートの使い方](https://support.mozilla.org/ja/kb/how-to-use-templates) をご覧ください。  
 ここでは、日本語版テンプレートの挙動について補足します。
 
-記事にテンプレート、例えば、[[T:Some Template]] （省略形として [[Template:Some Template]]）を含めると、テンプレートが製品の用語の場合には日本語版では独自の置き換えを行います。  
+記事にテンプレート、例えば、<code>[[T:Some Template]] </code>（省略形では <code>[[Template:Some Template]]</code>）を含めると、テンプレートが製品の用語の場合には日本語版では独自の置き換えを行います。  
 これは、日本語では Windows と Mac で訳語の違いが多数存在することによるもので、テンプレートはプラットフォームに応じた訳語で置き換えます。  
 製品の用語は l10n のソースの [ja.filters](https://github.com/mozilla-japan/gecko-l10n/blob/master/ja.filters) で定義しています。 
 
