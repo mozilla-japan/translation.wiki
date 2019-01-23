@@ -15,4 +15,52 @@ SUMO 日本語版では、製品の Windows と Mac の用語の違いに対応�
 実際の製品の用語は l10n のソースの [ja.filters](https://github.com/mozilla-japan/gecko-l10n/blob/master/ja.filters) で定義されています。 
 
 ### 日本語版独自のテンプレート
-* (TBD, [pickup](https://support.mozilla.org/ja/kb/category/60))
+[テンプレートの一覧](https://support.mozilla.org/ja/kb/category/60)より抜粋。
+* Template:-Export
+* Template:-Import
+* Template:Application
+* Template:Back
+* Template:BringAllToFront
+* Template:Browse
+* Template:CloseCMD
+* Template:Color
+* Template:Colors
+* Template:Cut
+* Template:Default
+* Template:Default-
+* Template:Export
+* Template:ExportNoun
+* Template:Front
+* Template:FullScreen
+* Template:Import
+* Template:Import-sare
+* Template:Import-simasita
+* Template:Import-simasu
+* Template:Import-sinai
+* Template:Import-sita
+* Template:Import-site
+* Template:Import-suru
+* Template:ImportNoun
+* Template:Minimize
+* Template:New-CMD
+* Template:NewFolderDefault
+* Template:Option
+* Template:OptionMenu
+* Template:Paste
+* Template:Print
+* Template:Property
+* Template:PropertyCMD
+* Template:SaveAs
+* Template:SaveFrameAs
+* Template:SaveImageAs
+* Template:SaveLinkTargetAs
+* Template:SaveMessageAs
+* Template:SavePageAs
+* Template:SelectAll
+* Template:Top
+* Template:TrashFolder
+* Template:Undo
+* Template:ViewProperty
+* Template:Window
+* Template:Wizard
+* Template:Zoom
