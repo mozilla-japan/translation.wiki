@@ -516,10 +516,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: プログラムカウンタ
   * cf.: pc
 * property
-  * Win/Linus: プロパティ
+  * Win/Linux: プロパティ
   * Mac: 情報
 * proxy
-  * OK: プロキシ
+  * OK: プロキシー
   * NG: プロクシ
 * public namespace
   * OK: 公開名前空間
@@ -663,7 +663,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: トラッキング
   * OK: 行動追跡
   * OK: 追跡
-  * note: 「トラッキング保護」などの機能名があるしある種の用語的にカタカナで「トラッキング」と表記することが多いですが、説明分中ではなるべく日本語を交えて誰でも理解しやすく訳しましょう。
+  * note: 「トラッキング防止」など機能名が用語的にカタカナで「トラッキング」と表記されることが多いですが、説明分中ではなるべく日本語を交えて、誰でも理解しやすい訳にしましょう。
 * tracking protection
   * OK: トラッキング防止
   * cf.: Private Browsing with Tracking Protection
@@ -675,7 +675,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: 幹
   * cf.: tree, branch
 * trash
-  * Win/Linus: ごみ箱
+  * Win/Linux: ごみ箱
   * Mac: ゴミ箱
 * trademark
   * OK: 商標
