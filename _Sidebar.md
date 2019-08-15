@@ -11,3 +11,5 @@
 [表記ガイドライン](Editorial-Guideline)  
 [Mozilla 用語集](Mozilla-L10N-Glossary)  
 [Firefox OS 用語集](Firefox-OS-Glossary)  
+
+[著作権とライセンスについて](Copyrights)
