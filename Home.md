@@ -50,11 +50,11 @@ SUMO のドキュメント翻訳状況は次のページで確認できます:
 
 
 ## Mozilla 公式ブログの翻訳
-Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはコミュニティで共有している [Medium](Medium) や [modest](https://dev.mozilla.jp/) に翻訳掲載しています。[Mozilla のメインブログ](https://blog.mozilla.org/) やユーザ向け、業界向けの記事、プロジェクト発表などについては [Medium](Medium) に、[Mozilla Hacks ブログ](https://hacks.mozilla.org/) の記事のように、完全に開発者向けでコードの書き方や高度な技術の説明をする記事については [modest](https://dev.mozilla.jp/) というように分けて掲載しています。
+Mozilla 公式サイトのブログ記事や Mozilla 社員の書いている記事の翻訳についてはコミュニティで共有している [Medium](Medium) や ~~[modest](https://dev.mozilla.jp/)~~ に翻訳掲載しています。[Mozilla のメインブログ](https://blog.mozilla.org/) やユーザ向け、業界向けの記事、プロジェクト発表などについては [Medium](Medium) に、[Mozilla Hacks ブログ](https://hacks.mozilla.org/) の記事のように、完全に開発者向けでコードの書き方や高度な技術の説明をする記事については ~~[modest](https://dev.mozilla.jp/)~~ というように分けて掲載しています。:warning: [modest の更新は、2019 年 11 月に終了](https://dev.mozilla.jp/about/) しています。
 
 * [Mozilla コミュニティ共有 Medium について](Medium)
-* [modest へのドキュメント翻訳掲載について](https://dev.mozilla.jp/project/translation/)
-* [modest へのHacks ブログ翻訳掲載について](https://dev.mozilla.jp/project/hacksmozillaorg/)
+* ~~[modest へのドキュメント翻訳掲載について](https://dev.mozilla.jp/project/translation/)~~
+* ~~[modest へのHacks ブログ翻訳掲載について](https://dev.mozilla.jp/project/hacksmozillaorg/)~~
 
 ブログ記事の翻訳では Wiki と異なり誰か他の人が翻訳を開始していてもそれに気付かないことがあります。翻訳開始から公開まで時間がかかりそうなとき、特に [Mozilla Blog](https://blog.mozilla.org/)、[Mozilla Hacks ブログ](https://hacks.mozilla.org/)、[Mozilla Tech (Medium)](https://medium.com/mozilla-tech) などの注目度が高い記事を翻訳される際には [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
 
