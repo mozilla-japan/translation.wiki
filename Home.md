@@ -96,7 +96,7 @@ SUMO で日本語翻訳をしている貢献者リストはこちらになりま
 
 ## 翻訳に便利なツールとサービス
 * 辞書系サービス
-  * 英日・日英辞書: [英辞朗 on the WEB](http://www.alc.co.jp/)
+  * 英日・日英辞書: [英辞郎 on the WEB](http://www.alc.co.jp/)
   * 類語・シソーラス: [weblio](http://thesaurus.weblio.jp/)
   * 類語辞書: [goo 辞書 - 類語辞書](http://dictionary.goo.ne.jp/thsrs/)
 * 拡張機能・アドオン
