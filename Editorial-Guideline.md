@@ -152,4 +152,4 @@ mozilla.jp の表記ルールとして採用していたものを公開してい
 
 ## 参考
 - [Microsoft 日本語スタイルガイド February, 2019](https://www.microsoft.com/ja-jp/language/StyleGuides)
-- [JTF 日本語標準スタイルガイド（翻訳用） 第 3.0 版](http://www.jtf.jp/jp/style_guide/styleguide_top.html)
+- [JTF 日本語標準スタイルガイド（翻訳用） 第 3.0 版](https://www.jtf.jp/tips/styleguide)
