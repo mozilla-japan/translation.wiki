@@ -110,7 +110,7 @@ Reviewフラグは、次のものがあります。
 * [Technical = 技術的な内容のレビューを求めています](https://developer.mozilla.org/docs/MDN/Contribute/Howto/Do_a_technical_review)
 * [Editional = 文章が整っているかのレビューを求めています](https://developer.mozilla.org/docs/MDN/Contribute/Howto/Do_an_editorial_review)
 
-始める前に、とりあえず保存すると、他の人が編集できないようにロックされる。
+始める前に、とりあえず保存すると、~~他の人が編集できないようにロックされる。~~※編集状態フラグを立てても、編集ロックされる仕様はありません。
 
 気にせず翻訳を始めるのが吉です。
 
