@@ -58,18 +58,35 @@ MDN の URL 階層と、github リポジトリの格納場所の階層とは一�
 
 ### Step3. ページの編集　（ToDo 要編集）
 
-1. 右上の「編集」ボタンで編集を開始する
-2. TITLE：まずタイトルを日本語にする
-3. URL スラグ：原文のままにする
+    - GitHubブラウザ上でmdn/contentリポジトリをforkする。
+    - Githubブラウザ上でmdn/translated-contentリポジトリをforkする。
+    - forkしたレポジトリをローカルへ`git clone`する。
+    - クローンしたcontentレポジトリへ移動して`yarn install`を実行する。
+    - contentレポジトリに`.env`ファイルを追加してtranslated-contentリポジトリ内のfilesディレクトリを環境変数CONTENT_TRANSLATED_ROOTに設定する。
+    - yarn startを実行する。
+    - ブラウザでlocalhost:5000へアクセスする。
+    	- ローカルでMDN Web Docsのテスト環境が動作する。
+    	- localhost:5000/ja/<ページ>で日本語ページを確認できる。
+
+    ローカルでMDNのサイトをテスト実行できるようになりました。
+    あとはtranslated-content/files以下の目的のファイルを更新、テスト実行して正常動作と見た目を確認、OKならfork元へプルリクエストを出すということですね。
+    forkからのpull requestの流れはなんとなく以下のサイトを確認中です。
+    http://kik.xii.jp/archives/179contentリポジトリに配置する`.env`ファイルのCONTENT_TRANSLATED_ROOTの値ですが、ホームディレクトリを$HOME、~で指定するとエラーでした。
+    ルート(/)からのフルパス指定だと正常動作しました。
+
 
 ### Step4. 実際に翻訳する （ToDo 要編集）
 
-左側に原文が表示されるので、右側に翻訳した内容を入力します。
+    http://localhost:5000/ja　にアクセスして翻訳/修正したいページまで行く
 
-このとき「ソース」ボタンで、直接 HTML タグを修正できるモードに切り替わります。
-リッチテキストエディタが、けっこう大変。
+    該当するファイルをエディタで開くか、ページ上部のOpen in your editor でエディタを開くか Quick-edit で編集する（と、localhostに反映されるので確認する）
+    forkしたリポジトリの作業ブランチにコミット->pushする
 
-基本的に HTML で記述されています。[MDN 専用テンプレート](https://developer.mozilla.org/ja/docs/MDN/Contribute/Structures/Macros/Commonly-used_macros)（{・・・}）もあるので、そこはいじらないよう注意するといいでしょう。HTML タグの中の ID 属性も、修正しないでください。
+
+基本的に HTML で記述されています。
+
+（ToDo このあたりは Yari でも該当？）
+[MDN 専用テンプレート](https://developer.mozilla.org/ja/docs/MDN/Contribute/Structures/Macros/Commonly-used_macros)（{・・・}）もあるので、そこはいじらないよう注意するといいでしょう。HTML タグの中の ID 属性も、修正しないでください。
 
 とはいえ、英語文を日本語にするのが大事です。細かなタグや属性は、レビューで直してもらえる(こともある)。
 
@@ -77,7 +94,12 @@ MDN の URL 階層と、github リポジトリの格納場所の階層とは一�
 
 Github の Pull Request を作成します。
 
+    Githubのmdn/translated-contents ページからPullRequestを生成（自動でレビュワーが設定される。レビュワーは自分から変えたりできない模様）
+
 ## 作業上のヒント
+
+### URL スラグ：原文のままにする
+スラグとは、URLの中で一番右にある / 以下のフレーズで、システム的には格納場所のディレクトリ名です。従来は、言語ごとに編集することができましたが、Yari では原文に統一することになりました。
 
 ### リンクの修正
 たとえば、ページ内のリンクが `https://developer.mozilla.org/en-US/Firefox` となっていたら、`en-US/` の部分を `ja/` に置換します。
