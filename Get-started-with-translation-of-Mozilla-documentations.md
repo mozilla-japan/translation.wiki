@@ -56,7 +56,12 @@ MDN の URL 階層と、github リポジトリの格納場所の階層とは一�
 → mdn/translated-content 側に追加する手順が必要 (ToDo)
 
 
-### Step3. ページの編集　（ToDo 要編集）
+### Step pre-3. ページの編集準備　（ToDo 要編集）
+
+既存の訳に、軽微な変更（数文字の誤字訂正など）をする場合は、ブラウザーから直接 github の編集機能を使うのが簡単です。
+（必要であればリンクをたどって）目的のファイルまで移動します。
+
+それ以上の編集が必要な場合、新規の訳を追加する場合には、必要なツールをインストールした上で、下記にあるような準備作業をします。
 
     - GitHubブラウザ上でmdn/contentリポジトリをforkする。
     - Githubブラウザ上でmdn/translated-contentリポジトリをforkする。
@@ -69,6 +74,9 @@ MDN の URL 階層と、github リポジトリの格納場所の階層とは一�
     	- localhost:5000/ja/<ページ>で日本語ページを確認できる。
 
     ローカルでMDNのサイトをテスト実行できるようになりました。
+
+### Step3. ページの編集　（ToDo 要編集）
+
     あとはtranslated-content/files以下の目的のファイルを更新、テスト実行して正常動作と見た目を確認、OKならfork元へプルリクエストを出すということですね。
     forkからのpull requestの流れはなんとなく以下のサイトを確認中です。
     http://kik.xii.jp/archives/179contentリポジトリに配置する`.env`ファイルのCONTENT_TRANSLATED_ROOTの値ですが、ホームディレクトリを$HOME、~で指定するとエラーでした。
