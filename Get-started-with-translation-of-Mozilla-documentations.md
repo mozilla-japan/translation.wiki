@@ -25,12 +25,12 @@ MDN 日本語版では、Web 開発者向けドキュメントである MDN Web 
 まだ未翻訳のドキュメントがあった場合、翻訳のリクエストと作業の進捗状況は、以下で確認できます。
 
 * [GitHub mozilla-japan/translation](https://github.com/mozilla-japan/translation/)
-* [GitHub mozilla-japan/translation 翻訳Wiki](https://github.com/mozilla-japan/translation/wiki)
 * [GitHub mozilla-japan/translation 翻訳リスト](https://github.com/mozilla-japan/translation/issues)
-* [API documentation status overview – The MDN project](https://developer.mozilla.org/docs/MDN/Doc_status/API)
-* [翻訳の進捗状況(Overview – The MDN project)](https://developer.mozilla.org/docs/MDN/Doc_status/Overview)
-* [タグ「editorial」の付いた要レビュー記事](https://developer.mozilla.org/ja/docs/needs-review/editorial)
+* [GitHub mozilla-japan/translation 翻訳Wiki](https://github.com/mozilla-japan/translation/wiki)
 * [最近の変更リビジョン | Mozilla サポート](https://support.mozilla.org/ja/kb/revisions?locale=ja&users=&start=&end=)
+* ~~[API documentation status overview – The MDN project](https://developer.mozilla.org/docs/MDN/Doc_status/API)~~
+* ~~[翻訳の進捗状況(Overview – The MDN project)](https://developer.mozilla.org/docs/MDN/Doc_status/Overview)~~
+* ~~[タグ「editorial」の付いた要レビュー記事](https://developer.mozilla.org/ja/docs/needs-review/editorial)~~
 
 ## 作業ステップ
 
