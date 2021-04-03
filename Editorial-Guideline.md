@@ -165,3 +165,8 @@ mozilla.jp の表記ルールとして採用していたものを公開してい
 ## 参考
 - [Microsoft 日本語スタイルガイド February, 2019](https://www.microsoft.com/ja-jp/language/StyleGuides)
 - [JTF 日本語標準スタイルガイド（翻訳用） 第 3.0 版](https://www.jtf.jp/tips/styleguide)
+
+## 文書情報
+
+- 最新版: https://github.com/mozilla-japan/translation/wiki/Editorial-Guideline
+- 更新日: 2021-04-04
