@@ -16,7 +16,7 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 
 
 ## 開発者向けドキュメント (MDN) の翻訳
-> *2020 年 12 月14 日に MDN が[新しいプラットフォームへ移行した](https://hacks.mozilla.org/2020/12/an-update-on-mdn-web-docs-localization-strategy/)ため、現在、翻訳機能が凍結されています。日本語への翻訳が解禁されるまでお待ちください。*
+> *2020 年 12 月14 日に MDN が[新しいプラットフォームへ移行した](https://hacks.mozilla.org/2020/12/an-update-on-mdn-web-docs-localization-strategy/)ため、以下は移行前のものです。いくつかリンクが切れているものがあります。*
 
 MDN でのドキュメント翻訳の仕方や支援ツールについてはこちらをご覧ください:
 * [**Mozillaドキュメント翻訳の始め方**](https://github.com/mozilla-japan/translation/wiki/Get-started-with-translation-of-Mozilla-documentations)
