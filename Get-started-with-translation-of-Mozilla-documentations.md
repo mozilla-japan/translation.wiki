@@ -68,7 +68,7 @@ yarn のインストールが済んだら、以下の手順で、ローカルで
     - GitHubブラウザ上でmdn/contentリポジトリをforkする。
     - Githubブラウザ上でmdn/translated-contentリポジトリをforkする。
     - forkしたレポジトリをローカルへ`git clone`する。 （mdn/content が約300MB、 mdn/translated-contentが約650MBです。 2021年4月時点）
-    - クローンしたcontentレポジトリへ移動して`yarn install`を実行する。
+    - クローンしたcontentレポジトリへ移動して`yarn install`を実行する。 （Debian系の Linux では、 `yarnpkg install` コマンドの実行前に NODE_PATH の設定が必要なことがある。）
     - ローカルのcontentレポジトリに`.env`ファイルを追加してtranslated-contentリポジトリ内のfilesディレクトリを環境変数CONTENT_TRANSLATED_ROOTに設定する。
     - yarn startを実行する。
     - ブラウザでlocalhost:5000へアクセスする。
