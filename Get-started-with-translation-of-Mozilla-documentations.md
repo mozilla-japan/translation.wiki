@@ -27,9 +27,11 @@ MDN 日本語版では、Web 開発者向けドキュメントである MDN Web 
 * [GitHub mozilla-japan/translation 翻訳リスト](https://github.com/mozilla-japan/translation/issues)
 * [GitHub mozilla-japan/translation 翻訳Wiki](https://github.com/mozilla-japan/translation/wiki)
 * [最近の変更リビジョン | Mozilla サポート](https://support.mozilla.org/ja/kb/revisions?locale=ja&users=&start=&end=)
-* ~~[API documentation status overview – The MDN project](https://developer.mozilla.org/docs/MDN/Doc_status/API)~~
-* ~~[翻訳の進捗状況(Overview – The MDN project)](https://developer.mozilla.org/docs/MDN/Doc_status/Overview)~~
 * ~~[タグ「editorial」の付いた要レビュー記事](https://developer.mozilla.org/ja/docs/needs-review/editorial)~~
+
+開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は、Yari への移行に伴い、MDN 上には無くなりました。類似的なものとして、翻訳状況を調査するためのツールがいくつか存在します。
+* [translation-tracer](https://github.com/hagiwaratakayuki/translation-tracer#readme)：英語版と日本語版の全ファイルを比較し、翻訳されていないページや更新されていないページ、その他、特殊な状況にあるページを探すことができます。（[関連 issue](https://github.com/mozilla-japan/translation/issues/548)）
+* [Translation dashboard](https://github.com/mdn/yari/pull/3797) ：英語版と構造的に差異が多いページをフィルタで探すことができる Yari ローカルサーバーで使える機能。日本語版の場合、http://localhost:5000/ja/_translations
 
 ## 作業ステップ
 
