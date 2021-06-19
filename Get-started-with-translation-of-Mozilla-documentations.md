@@ -61,7 +61,7 @@ MDN の URL 階層と、github リポジトリの格納場所の階層とは一�
 （必要であればリンクをたどって）目的のファイルまで移動します。
 
 それ以上の編集が必要な場合、新規の訳を追加する場合には、必要なツールをインストールした上で、下記にあるような準備作業をします。
-このあたりの説明と ツールの1つ yarn へのリンクは、 https://github.com/mdn/content#setup にあります。 （Debian系の Linux では、 yarn は yarnpkg パッケージに含まれています。 また、Node.js の 14.x が必要なので、Debianリポジトリのものが古い場合 ──buster 用の node.js は 10.x── は、[Node.js 開発元の案内](https://github.com/nodesource/distributions/blob/master/README.md)を参考に、新しいものをインストールしてください。）
+このあたりの説明と ツールの1つ yarn へのリンクは、 https://github.com/mdn/content#setup にあります。 （Ubuntu など Debian系の Linux では、 yarn は yarnpkg パッケージに含まれています。 また、Node.js の 14.x が必要です。Debianリポジトリのものが古い場合 ──buster 用の node.js は 10.x── は、[Node.js 開発元の案内](https://github.com/nodesource/distributions/blob/master/README.md)を参考に、新しいものをインストールしてください。これらを含めて、特記事項を[こちらにまとめました](http://hma.cocolog-nifty.com/blog/2021/05/post-74aeb7.html)。）
 
 yarn のインストールが済んだら、以下の手順で、ローカルでMDNサイトのテスト実行ができる環境を構築します。
 
