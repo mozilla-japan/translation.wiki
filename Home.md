@@ -16,7 +16,7 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 
 
 ## 開発者向けドキュメント (MDN) の翻訳
-> *2020 年 12 月14 日に MDN が[新しいプラットフォームへ移行した](https://hacks.mozilla.org/2020/12/an-update-on-mdn-web-docs-localization-strategy/)ため、以下は移行前のものです。いくつかリンクが切れているものがあります。*
+> *2020 年 12 月14 日に MDN が[新しいプラットフォームへ移行した](https://hacks.mozilla.org/2020/12/an-update-on-mdn-web-docs-localization-strategy/)ため、以下には古い情報を含む場合があります。*
 
 MDN でのドキュメント翻訳の仕方や支援ツールについてはこちらをご覧ください:
 * [**Mozillaドキュメント翻訳の始め方**](https://github.com/mozilla-japan/translation/wiki/Get-started-with-translation-of-Mozilla-documentations)
@@ -27,11 +27,9 @@ MDN でのドキュメント翻訳の仕方や支援ツールについてはこ�
   * [MDN - テンプレートについて](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
 * [MDN 翻訳お役立ちツール](https://github.com/mozilla-japan/translation/tree/master/MDN)
 
-開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は次のページで確認できます。特に翻訳優先度 (需要) が高い記事の翻訳状況はセクション毎のステータスページで最優先記事としてまとめられています:
-* [MDN - documentation status](https://developer.mozilla.org/ja/docs/MDN/Doc_status)
-  * [Overview (UI ローカライズ、エラー、ドキュメント)](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Overview)
-  * [Firefox](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Firefox), [DevTools](https://developer.mozilla.org/ja/docs/MDN/Doc_status/DevTools), [Game development](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Games)
-  * [HTML](https://developer.mozilla.org/ja/docs/MDN/Doc_status/HTML), [CSS](https://developer.mozilla.org/ja/docs/MDN/Doc_status/CSS), [JavaScript](https://developer.mozilla.org/ja/docs/MDN/Doc_status/JavaScript), [Glossary](https://developer.mozilla.org/ja/docs/MDN/Doc_status/Glossary)
+開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は、Yari への移行に伴い、MDN 上には無くなりました。類似的なものとして、翻訳状況を調査するためのツールがいくつか存在します。
+* [translation-tracer](https://github.com/hagiwaratakayuki/translation-tracer#readme)：英語版と日本語版の全ファイルを比較し、翻訳されていないページや更新されていないページ、その他、特殊な状況にあるページを探すことができます。（[関連 issue](https://github.com/mozilla-japan/translation/issues/548)）
+* [Translation dashboard](https://github.com/mdn/yari/pull/3797) ：英語版と構造的に差異が多いページをフィルタで探すことができる Yari ローカルサーバーで使える機能。日本語版の場合、http://localhost:5000/ja/_translations
 
 初めて翻訳する人向けにオススメのページとしては、記事として短く、技術的にさほど難しくなく、MDN 固有のマクロも少ないものがオススメです。具体的には、用語集、入門者向けのページ、Guide タグの付いているページなどが良いかもしれません:
 * [MDN - Glossary](https://developer.mozilla.org/docs/Glossary) - [英語原文](https://developer.mozilla.org/en-US/docs/Glossary)
