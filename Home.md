@@ -1,4 +1,4 @@
-Mozilla 関連の日本語翻訳コミュニティ Wiki です。
+Mozilla Japan の翻訳コミュニティ Wiki です。
 
 ## 翻訳のリクエスト
 Mozilla や Web 技術関連で翻訳が欲しいドキュメントのある方は [Issues に新規登録](https://github.com/mozilla-japan/translation/issues/new) してください。
@@ -8,7 +8,7 @@ Title には `[翻訳期日(省略可)] 原文タイトル` を、Comment には
 ## 翻訳ボランティア
 翻訳にご協力いただける方は、開発者向けドキュメント (MDN)、サポートドキュメント (SUMO)、ブログの翻訳に関する下記の説明をご覧の上で、好きな記事を選んで翻訳してください。対象に迷うときは [未完了の Issues リスト](https://github.com/mozilla-japan/translation/issues?state=open) から興味のある Issue を選び、翻訳開始を宣言してから翻訳作業を始めてください。
 
-翻訳が完了したらまた Issue に翻訳したテキストを公開している URL を書き込むか、翻訳結果を直接コメント欄に書き込むなどしてください。
+翻訳が完了したら翻訳したテキストを公開している URL を Issue に書き込むか、翻訳結果を直接コメント欄に書き込むなどしてください。
 
 新しい翻訳リクエスト (Issue) が登録されたときに通知を受けるには、このリポジトリ全体を Watch してください。Watch の有効化と解除 (Unwatch) はログインしてからページ上部のボタンで設定できます。
 
@@ -55,7 +55,7 @@ SUMO や MDN などのサイトの UI ローカライズは [Pontoon](https://po
 
 
 ## Mozilla 公式サイトの翻訳
-SUMO や MDN を除く Mozilla 公式サイト (www.mozilla.org) の翻訳については、2021年4月以降 Mozilla の従業員と外部委託されたベンダー (Mother Tongue) が行っています。
+SUMO や MDN などを除く Mozilla 公式サイト (www.mozilla.org) の翻訳については、2021年4月以降 Mozilla の従業員と外部委託されたベンダー (Mother Tongue) が行っています。
 
 * [Involving Mozilla copywriters and translation vendors in mozilla.org localization - Localization - Mozilla Discourse](https://discourse.mozilla.org/t/involving-mozilla-copywriters-and-translation-vendors-in-mozilla-org-localization/77978)
 
@@ -71,7 +71,7 @@ Mozilla 公式ブログや Mozilla 社員の書いている記事の翻訳につ
 
 
 ## Translator / Localizer チーム
-Mozilla 翻訳コミュニティの GitHub レポジトリで important など Labels の設定や他の人のコメントの編集などを行うには権限が必要です。翻訳にご協力いただける方は Translator チームの一員として編集権限 (リポジトリの Push 権限、Wiki や Issues の編集権限) を付与しますので、[dynamis](http://dynamis.jp/) などにコンタクトしてください。
+翻訳コミュニティの GitHub Issues で important など Labels の設定や他の人のコメントの編集などを行うには権限が必要です。翻訳にご協力いただける方は Translator チームの一員として編集権限 (リポジトリの Push 権限、Wiki や Issues の編集権限) を付与しますので、[dynamis](http://dynamis.jp/) などにコンタクトしてください。
 
 Mozilla 製品のローカライズで日本語ロケールのリーダーをしているメンバーなどはこちらに記載されています:
 * [Mozilla Wiki - L10n:Teams:ja](https://wiki.mozilla.org/L10n:Teams:ja)
@@ -100,7 +100,7 @@ SUMO で日本語翻訳をしている貢献者リストはこちらになりま
 * 拡張機能・アドオン
   * [S3.Translator](https://addons.mozilla.org/ja/firefox/addon/s3_translator/)
 
-:warning: 拡張機能はセキュリティ上の理由から mozilla.org ドメインの一部 (SUMO 等) で機能しないことがあります。
+:warning: 拡張機能はセキュリティ上の理由から mozilla.org ドメインの一部 (SUMO や AMO 等) で実行が制限され機能しないことがあります。
 
 ## アプリケーションのローカライズ
 Firefox や Thunderbird などのアプリケーションのユーザインターフェイスを日本語化 (ローカライズ) することに興味がある方はこちらをご覧ください:
@@ -111,6 +111,6 @@ Firefox や Thunderbird などのアプリケーションのユーザインタ�
 ## 何かあれば
 そのほか何かお気付きの点や不明な点などあればコミュニティの Slack や Google Groups、フォーラムでお尋ねください。
 
-* [Mozilla Japan コミュニティ Slack](https://join.slack.com/t/mozillajp/shared_invite/MjI2NDMwODUwNzY5LTE1MDI4MjEyMjktYjE2MThlMmM4OA)
+* [Mozilla Japan コミュニティ Slack](https://join.slack.com/t/mozillajp/shared_invite/MjI2NDMwODUwNzY5LTE1MDI4MjEyMjktYjE2MThlMmM4OA) の #translation チャンネル
 * [Mozilla 翻訳グループ Google Groups](http://groups.google.com/group/mozilla-translations-ja)
 * [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/)
