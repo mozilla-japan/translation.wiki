@@ -54,6 +54,14 @@ SUMO や MDN などのサイトの UI ローカライズは [Pontoon](https://po
 アカウントを作成してログインすれば誰でもサイトの日本語化に提案 (suggest) でき、各言語の編集権限を持つスタッフがその提案をレビューして実際のサイトに反映される流れです。
 
 
+## Mozilla 公式サイトの翻訳
+SUMO や MDN を除く Mozilla 公式サイト (www.mozilla.org) の翻訳については、2021年4月以降 Mozilla の従業員と外部委託されたベンダー (Mother Tongue) が行っています。
+
+* [Involving Mozilla copywriters and translation vendors in mozilla.org localization - Localization - Mozilla Discourse](https://discourse.mozilla.org/t/involving-mozilla-copywriters-and-translation-vendors-in-mozilla-org-localization/77978)
+
+もし翻訳に誤りを見つけた場合は Bugzilla で[バグとして報告](https://bugzilla.mozilla.org/enter_bug.cgi?assigned_to=pmo@mozilla.com&bug_ignored=0&bug_severity=--&bug_status=NEW&bug_type=defect&cf_fx_iteration=---&cf_fx_points=---&comment=***Affected%20page%20URL***%0D%0AEnter%20the%20URL%20of%20the%20affected%20page%20here.%0D%0A%0D%0A***Published%20translation***%0D%0AEnter%20the%20published%20translation%20here.%0D%0A%0D%0A***Suggested%20translation***%0D%0AEnter%20your%20suggested%20translation%20here.%0D%0A%0D%0A***Error%20type***%0D%0AChoose%20between%20the%20following%20error%20types:%0D%0A-%20Adequacy%20(Is%20the%20translation%27s%20meaning%20clear%3F%20Has%20meaning%20been%20added%20or%20removed%20in%20the%20translation%3F%20Is%20the%20translation%20intelligible%3F)%0D%0A-%20Fluency%20(Does%20the%20translation%20follow%20proper%20grammar%20and%20spelling%20rules%3F%20Is%20it%20expressed%20awkwardly%3F)%0D%0A-%20Inconsistency%20(Does%20the%20translation%20use%20a%20term%20that%27s%20inconsistent%20with%20other%20uses%20of%20that%20term%20at%20Mozilla%3F%20Is%20the%20style%20inconsistent%20with%20other%20content%20in%20this%20language%3F)%0D%0A%0D%0A***Comments***%0D%0AEnter%20any%20specific%20comments%20here.&contenttypemethod=list&contenttypeselection=text/plain&defined_groups=1&filed_via=standard_form&flag_type-37=X&flag_type-4=X&flag_type-607=X&flag_type-733=X&flag_type-746=X&flag_type-787=X&flag_type-800=X&flag_type-803=X&flag_type-864=X&flag_type-936=X&form_name=enter_bug&keywords=vendor-l10n-error,%20&maketemplate=Remember%20values%20as%20bookmarkable%20template&op_sys=Unspecified&priority=--&product=Mozilla%20Localizations&rep_platform=Unspecified&target_milestone=---&version=unspecified)してください。
+
+
 ## Mozilla 公式ブログの翻訳
 Mozilla 公式ブログや Mozilla 社員の書いている記事の翻訳については、コミュニティで共有している [Medium](https://medium.com/mozilla-japan) に掲載しています。
 
