@@ -10,8 +10,8 @@ Title には "\[翻訳期日(省略可)\] 原文タイトル" を、Comment に�
 
 
 ## 翻訳ボランティア
-翻訳にご協力いただける方は、下記の開発者向けドキュメント (MDN)、サポートドキュメント (SUMO)、ブログの翻訳に関する説明をご覧の上で、好きな記事を選んで翻訳してください。対象に迷うときは [未完了の Issues リスト](https://github.com/mozilla-japan/translation/issues?state=open) を見て、興味のある Issue で翻訳開始すると宣言して翻訳作業を始めてください。  
-翻訳が完了したらまた Issue に翻訳したテキストを公開している URL を書き込むか、翻訳結果を直接コメント欄に書き込むなどしてください。  
+翻訳にご協力いただける方は、開発者向けドキュメント (MDN)、サポートドキュメント (SUMO)、ブログの翻訳に関する下記の説明をご覧の上で、好きな記事を選んで翻訳してください。対象に迷うときは [未完了の Issues リスト](https://github.com/mozilla-japan/translation/issues?state=open) から興味のある Issue を選び、翻訳開始を宣言してから翻訳作業を始めてください。
+翻訳が完了したらまた Issue に翻訳したテキストを公開している URL を書き込むか、翻訳結果を直接コメント欄に書き込むなどしてください。
 新しい翻訳リクエスト (Issue) が登録されたときに通知を受けるには、このリポジトリ全体を Watch してください。Watch の有効化と解除 (Unwatch) はログインしてからページ上部のボタンで設定できます。
 
 
@@ -27,7 +27,7 @@ MDN でのドキュメント翻訳の仕方や支援ツールについてはこ�
   * [MDN - テンプレートについて](https://developer.mozilla.org/ja/docs/Project:Custom_Templates)
 * [MDN 翻訳お役立ちツール](https://github.com/mozilla-japan/translation/tree/master/MDN)
 
-開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は、Yari への移行に伴い、MDN 上には無くなりました。類似的なものとして、翻訳状況を調査するためのツールがいくつか存在します。
+開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は、[Yari](https://developer.mozilla.org/ja/docs/MDN/Yari) への移行に伴い、MDN 上には無くなりました。類似的なものとして、翻訳状況を調査するためのツールがいくつか存在します。
 * [translation-tracer](https://github.com/hagiwaratakayuki/translation-tracer#readme)：英語版と日本語版の全ファイルを比較し、翻訳されていないページや更新されていないページ、その他、特殊な状況にあるページを探すことができます。（[関連 issue](https://github.com/mozilla-japan/translation/issues/548)）
 * [Translation dashboard](https://github.com/mdn/yari/pull/3797) ：英語版と構造的に差異が多いページをフィルタで探すことができる Yari ローカルサーバーで使える機能。日本語版の場合、http://localhost:5000/ja/_translations
 
