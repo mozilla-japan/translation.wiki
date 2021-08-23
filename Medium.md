@@ -11,8 +11,7 @@ Mozilla 公式ブログや Medium などの記事を翻訳される際には、M
 * (翻訳掲載許可を取る)
   * Mozilla の公式ブログや Mozilla で働いているスタッフのブログ記事、Medium Story については個別に著者に翻訳掲載許可を取っていただく必要はありません。そのほかの記事の翻訳をする場合にはライセンスにご注意ください。
 * (Issues で翻訳開始宣言をする)
-  * 翻訳開始から公開まで時間がかかりそうなとき、特に [Mozilla Blog](https://blog.mozilla.org/)、[Mozilla Hacks ブログ](https://hacks.mozilla.org/)、[Mozilla Tech (Medium)](https://medium.com/mozilla-tech) などの注目度が高い記事を公開間もなく翻訳される際には [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
-  * ブログ記事の翻訳では Wiki と異なり誰か他の人が翻訳を開始していてもそれに気付かないことがあります。翻訳開始から公開まで時間がかかりそうなとき、
+  * ブログ記事の翻訳では Wiki と異なり誰か他の人が翻訳を開始していてもそれに気付かないことがあります。翻訳開始から公開まで時間がかかりそうなとき、特に [Mozilla Blog](https://blog.mozilla.org/)、[Mozilla Hacks ブログ](https://hacks.mozilla.org/)、[Mozilla Tech (Medium)](https://medium.com/mozilla-tech) などの注目度が高い記事を公開間もなく翻訳される際には [Issues](https://github.com/mozilla-japan/translation/issues) でどの記事を翻訳するか宣言する Issue を登録した上で翻訳してください。
 * 草稿を書き始める
   * [mozilla-japan Publication](https://medium.com/mozilla-japan) 配下のページで右上の Mozilla アイコン (ユーザアイコンの右) をクリックしてでるサブニュー「[New story](https://medium.com/mozilla-japan/new-story)」を選択してください。
   * トップページで「Write a story」をクリックしたりユーザアイコンの「New story」を選択して書き始めた場合には個人の記事として公開するモードで記事 (story) の執筆が開始されます。その場合は「･･･」ボタンのサブメニュー「Add to publication」で mozilla-japan を選択して [mozilla-japan Publication](https://medium.com/mozilla-japan) に追加してください ([サポート記事参照](https://help.medium.com/hc/en-us/articles/213904978-Add-to-publication))
@@ -69,7 +68,6 @@ Medium は一般的なブログやソーシャルサービスとは少し異な�
   * [Mozilla Tech](https://medium.com/mozilla-tech)
   * [Mozilla Open Innovation](https://medium.com/mozilla-open-innovation)
 * エンジニア向けのブログや Medium
-  * ソースコードを交えた解説や高度な技術的な説明がメインのブログについては Medium よりも [modest への掲載](https://dev.mozilla.jp/project/translation/) をオススメしています。
   * [Mozilla Hacks](https://hacks.mozilla.org/)
   * [JavaScript](https://blog.mozilla.org/javascript/)
   * [Servo](https://blog.servo.org/)
