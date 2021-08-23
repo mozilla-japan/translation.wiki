@@ -112,5 +112,5 @@ Firefox や Thunderbird などのアプリケーションのユーザインタ�
 そのほか何かお気付きの点や不明な点などあればコミュニティの Slack や Google Groups、フォーラムでお尋ねください。
 
 * [Mozilla Japan コミュニティ Slack](https://join.slack.com/t/mozillajp/shared_invite/MjI2NDMwODUwNzY5LTE1MDI4MjEyMjktYjE2MThlMmM4OA) の #translation チャンネル
-* [Mozilla 翻訳グループ Google Groups](http://groups.google.com/group/mozilla-translations-ja)
-* [Mozilla 翻訳フォーラム](http://forums.firehacks.org/trans/)
+* [Mozilla 翻訳グループ Google Groups](https://groups.google.com/group/mozilla-translations-ja)
+* [Mozilla 翻訳フォーラム](https://forums.firehacks.org/trans/)
