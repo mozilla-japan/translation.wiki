@@ -31,7 +31,7 @@ MDN 日本語版では、Web 開発者向けドキュメントである MDN Web 
 
 開発者向けドキュメントサイト Mozilla Developer Network (MDN) のドキュメント翻訳状況は、Yari への移行に伴い、MDN 上には無くなりました。類似的なものとして、翻訳状況を調査するためのツールがいくつか存在します。
 * [translation-tracer](https://github.com/hagiwaratakayuki/translation-tracer#readme)：英語版と日本語版の全ファイルを比較し、翻訳されていないページや更新されていないページ、その他、特殊な状況にあるページを探すことができます。（[関連 issue](https://github.com/mozilla-japan/translation/issues/548)）
-* [Translation dashboard](https://github.com/mdn/yari/pull/3797) ：英語版と構造的に差異が多いページをフィルタで探すことができる Yari ローカルサーバーで使える機能。日本語版の場合、http://localhost:5000/ja/_translations
+* [Translation dashboard](https://github.com/mdn/yari/pull/3797) ：英語版と構造的に差異が多いページをフィルタで探すことができる Yari ローカルサーバーで使える機能。日本語版の場合、http://localhost:5042/ja/_translations
 
 ## 作業ステップ
 
@@ -73,9 +73,9 @@ yarn のインストールが済んだら、以下の手順で、ローカルで
     - クローンしたcontentレポジトリへ移動して`yarn install`を実行する。 （Debian系の Linux では、 `yarnpkg install` コマンドの実行前に NODE_PATH の設定が必要なことがある。）
     - ローカルのcontentレポジトリに`.env`ファイルを追加して、translated-contentリポジトリ内のfilesディレクトリの絶対パス を環境変数CONTENT_TRANSLATED_ROOTに設定する。
     - yarn startを実行する。
-    - ブラウザでlocalhost:5000へアクセスする。
+    - ブラウザでlocalhost:5042へアクセスする。
     	- ローカルでMDN Web Docsのテスト環境が動作する。
-    	- localhost:5000/ja/<ページ>で日本語ページを確認できる。
+    	- localhost:5042/ja/<ページ>で日本語ページを確認できる。
 
     ローカルでMDNのサイトをテスト実行できるようになりました。
 
@@ -89,7 +89,7 @@ yarn のインストールが済んだら、以下の手順で、ローカルで
 
 ### Step4. 実際に翻訳する （ToDo 要編集）
 
-    http://localhost:5000/ja　にアクセスして翻訳/修正したいページまで行く
+    http://localhost:5042/ja　にアクセスして翻訳/修正したいページまで行く
 
     該当するファイルをエディタで開くか、ページ上部のOpen in your editor でエディタを開くか Quick-edit で編集する（と、localhostに反映されるので確認する）
     forkしたリポジトリの作業ブランチにコミット->pushする
