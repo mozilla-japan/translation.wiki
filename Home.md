@@ -14,6 +14,8 @@ Title には `[翻訳期日(省略可)] 原文タイトル` を、Comment には
 
 
 ## 開発者向けドキュメント (MDN) の翻訳
+月 1 回のペースで、翻訳コミュニティ定例ミートアップというイベントを開催しています（現状オンライン）。
+最新の開催予定は [Mozilla Japan コミュニティの Doorkeeper ページ](https://mozilla.doorkeeper.jp/)を見てください（土曜日の昼間です）。
 > *2020 年 12 月14 日に MDN が[新しいプラットフォームへ移行した](https://hacks.mozilla.org/2020/12/an-update-on-mdn-web-docs-localization-strategy/)ため、以下には古い情報を含む場合があります。*
 
 開発者向けドキュメントサイト [Mozilla Developer Network](https://developer.mozilla.org/ja/) (MDN) でのドキュメント翻訳の仕方や支援ツールについてはこちらをご覧ください:
