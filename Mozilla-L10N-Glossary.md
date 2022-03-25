@@ -254,8 +254,14 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * note: 製品 UI に含まれるブランド名は訳さない
 * Firefox for Android
   * OK: Android 版 Firefox
+  * NG: Android 用 Firefox
 * Firefox for Desktop
   * OK: デスクトップ版 Firefox
+* Firefox for iOS
+  * OK: iOS 版 Firefox
+  * NG: iOS 用 Firefox
+* Firefox Account
+  * OK: Firefox アカウント
 * firewall
   * OK: ファイアウォール
   * NG: ファイヤウォール
@@ -272,8 +278,15 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * OK: 分離ウィンドウ
 * footprint
   * OK: フットプリント
+* free
+  * OK: 自由
+  * OK: 無料
+  * note: 英語では正しく区別できないため文脈により訳し分ける。理念を指す場合は必ず「自由」を使い、「無料」は NG。
 * free software
   * OK: フリーソフトウェア
+  * OK: 自由ソフトウェア
+  * NG: 無料ソフトウェア
+  * cf.: free
 * from
   * OK: 差出人
   * cf.: to, sender
