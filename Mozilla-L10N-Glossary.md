@@ -515,6 +515,10 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * preference
   * OK: 設定
   * cf.: option
+* primary password
+  * OK: マスターパスワード
+  * cf.: master password
+  * note: 2020 年頃に英語の "master" という単語が「主人/奴隷」差別を連想させるとの理由で英語圏で言い換え運動が起こったが、日本語での master に差別的な意味は無く、この本来の機能とも全く関係ないため、「プライマリーパスワード」ではなく従来の「マスターパスワード」を使用する。
 * private browsing
   * OK: プライベートブラウジング
 * Private Browsing with Tracking Protection
