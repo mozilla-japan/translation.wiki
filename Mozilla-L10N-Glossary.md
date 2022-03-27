@@ -141,7 +141,6 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * context menu
   * OK: コンテキストメニュー
   * NG: コンテクストメニュー
-  * note: context だけなら「文脈」
 * cookie
   * OK: Cookie
   * NG: クッキー
