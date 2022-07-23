@@ -30,7 +30,7 @@ Title には `[翻訳期日(省略可)] 原文タイトル` を、Comment には
 MDN のドキュメント翻訳状況は、[Yari](https://developer.mozilla.org/ja/docs/MDN/Yari) への移行に伴い、MDN 上には無くなりました。類似的なものとして、翻訳状況を調査するためのツールがいくつか存在します。
 * [translation-tracer](https://github.com/hagiwaratakayuki/translation-tracer#readme)：英語版と日本語版の全ファイルを比較し、翻訳されていないページや更新されていないページ、その他、特殊な状況にあるページを探すことができます。（[関連 issue](https://github.com/mozilla-japan/translation/issues/548)）
 * [Translation dashboard](https://github.com/mdn/yari/pull/3797) ：英語版と構造的に差異が多いページをフィルタで探すことができる Yari ローカルサーバーで使える機能。日本語版の場合、http://localhost:5000/ja/_translations
-* [[MDN en-US / ja ページリスト](https://mdn.lavoscore.org/)]：正規表現フィルタに単語やディレクトリ名を入力し、ラジオボタンから ja / not ja などを選択することで、翻訳されているページ、まだ翻訳されていないページを絞り込むことができます。例：https://mdn.lavoscore.org/?filter=not-ja&regex_b=glossary
+* [MDN en-US / ja ページリスト](https://mdn.lavoscore.org/)：正規表現フィルタに単語やディレクトリ名を入力し、ラジオボタンから ja / not ja などを選択することで、翻訳されているページ、まだ翻訳されていないページを絞り込むことができます。例：https://mdn.lavoscore.org/?filter=not-ja&regex_b=glossary
 
 初めて翻訳する人向けにオススメのページとしては、記事として短く、技術的にさほど難しくなく、MDN 固有のマクロも少ないものがオススメです。具体的には、用語集、入門者向けのページなどが良いかもしれません:
 * [MDN Web Docs 用語集](https://developer.mozilla.org/docs/Glossary) (英語原文: [MDN Web Docs Glossary](https://developer.mozilla.org/en-US/docs/Glossary))
