@@ -73,7 +73,8 @@ Mozilla の日本語ローカライズコミュニティでは製品全体を通
 
 * 表記の例
   * 悪い例: Firefox　は Mozillaプロジェクト（mozilla.org）による次世代Ｗｅｂブラウザです!
-  * 良い例: Firefox は Mozilla プロジェクト(mozilla.org) による次世代ウェブブラウザです！
+  * 良い例(旧): Firefox　は Mozillaプロジェクト（mozilla.org）による次世代Ｗｅｂブラウザです!
+  * 良い例(現行): Firefox は Mozilla プロジェクト (mozilla.org) による次世代ウェブブラウザです！
 
 ### 類似表現とかな漢字
 
