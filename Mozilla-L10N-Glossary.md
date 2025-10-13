@@ -567,7 +567,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
   * NG: レンダー
   * 例外: Render-blocking など用語の頭に来る場合には「レンダーブロッキング」のようにオリジナルに合わせる
 * repository
-  * OK: リポジトリ
+  * OK: リポジトリー
   * NG: レポジトリ
 * return receipt (Thunderbird)
   * OK: 開封確認
@@ -700,7 +700,7 @@ Mozilla コミュニティの翻訳やローカライズ関係者の皆さんご
 * trademark policy
   * OK: 商標ポリシー
 * tree
-  * OK: ツリー (リポジトリや技術用語)
+  * OK: ツリー (リポジトリーや技術用語)
   * OK: 木 (植物)
   * cf.: branch, trunk
 * trust certificate
