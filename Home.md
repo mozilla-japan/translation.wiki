@@ -99,7 +99,6 @@ SUMO で日本語翻訳をしている貢献者リストはこちらになりま
 * 辞書系サービス
   * 英日・日英辞書: [英辞郎 on the WEB](https://eow.alc.co.jp/)
   * 類語・シソーラス: [weblio](https://thesaurus.weblio.jp/)
-  * 類語辞書: [goo 辞書 - 類語辞書](https://dictionary.goo.ne.jp/thsrs/)
 * 拡張機能・アドオン
   * [S3.Translator](https://addons.mozilla.org/ja/firefox/addon/s3_translator/)
 
