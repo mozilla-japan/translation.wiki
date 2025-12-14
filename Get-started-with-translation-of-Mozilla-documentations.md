@@ -59,10 +59,10 @@ MDN の URL 階層と、GitHub リポジトリーの格納場所の階層とは�
 既存の訳に、軽微な変更（数文字の誤字訂正など）をする場合は、ブラウザーから直接 github の編集機能を使うのが簡単です。
 （必要であればリンクをたどって）目的のファイルまで移動します。
 
-それ以上の編集が必要な場合、新規の訳を追加する場合には、必要なツールをインストールした上で、ローカル環境構築作業をします。
-このあたりの説明と ツールの 1 つ yarn へのリンクは、https://github.com/mdn/content#build-the-site にあります。
+それ以上の編集が必要な場合、新規の訳を追加する場合には、ローカル環境構築作業をします。
+このあたりの説明は、https://github.com/mdn/content#build-the-site にあります。
 
-ローカルで編集するには、Git とテキストエディタがあれば十分ですが、yarn をインストールすることで、ローカルで MDN サイトのテスト実行ができる環境を構築できます。
+ローカルで編集するには、Git とテキストエディタがあれば十分ですが、npm install を実行することで、ローカルで MDN サイトのテスト実行ができる環境を構築できます。
 
 ### Step3. ページの編集
 
@@ -119,11 +119,8 @@ PR が承認されてから、一定時間の後に編集結果が公開され�
 一度にページの全部を翻訳しなくても構いません。タイトルと見出しだけとか、テキストを段落ごとに置き換えていくのでもいいです。
 
 ## FAQ
-
-### Linux 環境での yarn インストール
-Ubuntu など Debian系の Linux では、yarn は yarnpkg パッケージに含まれています。 また、Node.js の 14.x が必要です。Debian リポジトリーのものが古い場合 ──buster 用の node.js は 10.x── は、[Node.js 開発元の案内](https://github.com/nodesource/distributions/blob/master/README.md)を参考に、新しいものをインストールしてください。これらを含めて、特記事項を[こちらにまとめました](http://hma.cocolog-nifty.com/blog/2021/05/post-74aeb7.html)。)
-Debian 系の Linux では、`yarn install` コマンドの実行前に NODE_PATH の設定が必要なことがあるようです。
-
+yarn は不要になりました（2025/12/1～）。
+### Linux 環境での `.env` での CONTENT_TRANSLATED_ROOT の値
 リポジトリーに配置する `.env` ファイルの CONTENT_TRANSLATED_ROOT の値ですが、ホームディレクトリーを $HOME、~ で指定するとエラーになるようです。
 ルート(/) からのフルパス指定だと正常動作します。
 
