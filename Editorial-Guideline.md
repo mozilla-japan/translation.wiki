@@ -163,10 +163,11 @@ mozilla.jp の表記ルールとして採用していたものを公開してい
   * (訳語) サンダーバード
 
 ## 参考
-* [Microsoft 日本語スタイルガイド February, 2019](https://www.microsoft.com/ja-jp/language/StyleGuides)
-* [JTF 日本語標準スタイルガイド（翻訳用） 第 3.0 版](https://www.jtf.jp/tips/styleguide)
+* [JTF 日本語標準スタイルガイド（翻訳用） 第 4.0 版](https://www.jtf.jp/tips/styleguide)
+* [Microsoft Localization Style Guides](https://learn.microsoft.com/ja-jp/globalization/reference/microsoft-style-guides) - [日本語スタイルガイド](https://aka.ms/japanese-styleguide) [PDF]
+* [Apple Style Guide](https://support.apple.com/ja-jp/guide/applestyleguide/welcome/web)
 
 ## 文書情報
 
 * 最新版: https://github.com/mozilla-japan/translation/wiki/Editorial-Guideline
-* 更新日: 2021-04-04
+* 更新日: 2026-10-27
